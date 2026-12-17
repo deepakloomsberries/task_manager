@@ -49,7 +49,7 @@ describe("TOTP", () => {
 
   it("builds the otpauth link apps scan", () => {
     const url = otpauthUrl("ABC", "priya@demo.local");
-    expect(url).toMatch(/^otpauth:\/\/totp\/Looms%20%26%20Berries%20Tasks%3Apriya%40demo\.local\?/);
+    expect(url).toMatch(/^otpauth:\/\/totp\/Donetella%20Tasks%3Apriya%40demo\.local\?/);
     expect(url).toContain("secret=ABC");
     expect(url).toContain("period=30");
   });

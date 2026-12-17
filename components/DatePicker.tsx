@@ -89,7 +89,7 @@ export default function DatePicker({
           type="button"
           title={title ?? "Reschedule"}
           onClick={() => setOpen((o) => !o)}
-          className={`flex h-7 w-7 items-center justify-center rounded-md text-slate-400 hover:bg-slate-100 hover:text-sky-600 dark:hover:bg-slate-700 ${className}`}
+          className={`flex h-7 w-7 items-center justify-center rounded-md text-slate-400 hover:bg-slate-100 hover:text-brand-600 dark:hover:bg-slate-700 ${className}`}
         >
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" className="shrink-0">
             <rect x="3" y="4" width="18" height="18" rx="2" />
@@ -134,9 +134,9 @@ export default function DatePicker({
                   onClick={() => pick(d)}
                   className={`h-8 rounded-md text-sm ${
                     isSel
-                      ? "bg-sky-600 font-semibold text-white"
+                      ? "bg-brand-600 font-semibold text-white"
                       : isToday
-                        ? "bg-sky-50 text-sky-700 dark:bg-sky-950/50 dark:text-sky-300"
+                        ? "bg-brand-50 text-brand-700 dark:bg-brand-950/50 dark:text-brand-300"
                         : "hover:bg-slate-100 dark:hover:bg-slate-700"
                   }`}
                 >
@@ -149,7 +149,7 @@ export default function DatePicker({
             <button type="button" onClick={() => { setValue(""); setOpen(false); onPick?.(""); }} className="text-slate-400 hover:text-red-600">
               Clear
             </button>
-            <button type="button" onClick={() => pick(new Date())} className="font-medium text-sky-600 hover:underline">
+            <button type="button" onClick={() => pick(new Date())} className="font-medium text-brand-600 hover:underline">
               Today
             </button>
           </div>

@@ -12,7 +12,7 @@ export default function TurnOffPublicLinks() {
       type="button"
       disabled={pending}
       onClick={() => {
-        if (!window.confirm("Turn off every public link in the company? Files go back to 'Looms & Berries' access; people with old links can't download any more.")) return;
+        if (!window.confirm("Turn off every public link in the company? Files go back to 'Donetella' access; people with old links can't download any more.")) return;
         start(async () => {
           await turnOffAllPublicLinks();
           router.refresh();

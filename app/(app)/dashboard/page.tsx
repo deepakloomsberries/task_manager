@@ -147,20 +147,20 @@ export default async function DashboardPage() {
       <AutoRefresh />
       <ReviewTasksBanner />
       {/* Hero */}
-      <div className="relative overflow-hidden rounded-2xl bg-gradient-to-br from-sky-600 to-sky-500 p-6 text-white shadow-sm sm:p-8">
+      <div className="relative overflow-hidden rounded-2xl bg-gradient-to-br from-brand-600 to-brand-500 p-6 text-white shadow-sm sm:p-8">
         <div className="flex flex-wrap items-start justify-between gap-4">
           <div>
-            <p className="flex items-center gap-2 text-sm font-medium text-sky-100">
+            <p className="flex items-center gap-2 text-sm font-medium text-brand-100">
               <span>{dateLine}</span>
-              <span className="text-sky-200/70">·</span>
+              <span className="text-brand-200/70">·</span>
               <LiveClock tz={tz} className="tabular-nums" />
             </p>
             <h1 className="mt-1 text-2xl font-bold sm:text-3xl">
               {greeting(localHour)}, {first}
             </h1>
-            <p className="mt-1 text-sky-50/90">{summary}</p>
+            <p className="mt-1 text-brand-50/90">{summary}</p>
           </div>
-          <Link href="/tasks?new=1" className="rounded-lg bg-white/95 px-4 py-2 text-sm font-semibold text-sky-700 shadow-sm hover:bg-white">
+          <Link href="/tasks?new=1" className="rounded-lg bg-white/95 px-4 py-2 text-sm font-semibold text-brand-700 shadow-sm hover:bg-white">
             + New task
           </Link>
         </div>
@@ -172,7 +172,7 @@ export default async function DashboardPage() {
               className="rounded-xl bg-white/10 px-4 py-3 backdrop-blur-sm transition hover:bg-white/20"
             >
               <div className="text-2xl font-bold">{c.value}</div>
-              <div className="text-xs text-sky-50/90">{c.label}</div>
+              <div className="text-xs text-brand-50/90">{c.label}</div>
             </Link>
           ))}
         </div>
@@ -191,12 +191,12 @@ export default async function DashboardPage() {
             {timer ? (
               <div className="flex flex-wrap items-center justify-between gap-4">
                 <div className="flex items-center gap-3">
-                  <span className="flex h-11 w-11 items-center justify-center rounded-full bg-sky-100 text-xl">⏱️</span>
+                  <span className="flex h-11 w-11 items-center justify-center rounded-full bg-brand-100 text-xl">⏱️</span>
                   <div className="min-w-0">
-                    <Link href={taskHref(timer.task.id, "/dashboard")} className="block truncate font-medium hover:text-sky-700">
+                    <Link href={taskHref(timer.task.id, "/dashboard")} className="block truncate font-medium hover:text-brand-700">
                       {timer.task.title}
                     </Link>
-                    <LiveElapsed startedAt={timer.startedAt.toISOString()} className="text-sm text-sky-600" />
+                    <LiveElapsed startedAt={timer.startedAt.toISOString()} className="text-sm text-brand-600" />
                     <span className="ml-1 text-xs text-slate-400">running</span>
                   </div>
                 </div>
@@ -209,7 +209,7 @@ export default async function DashboardPage() {
               <div className="flex flex-wrap items-center justify-between gap-4">
                 <div className="min-w-0">
                   <div className="mb-0.5 text-xs text-slate-400">Suggested next task</div>
-                  <Link href={taskHref(focus.id, "/dashboard")} className="block truncate font-medium hover:text-sky-700">
+                  <Link href={taskHref(focus.id, "/dashboard")} className="block truncate font-medium hover:text-brand-700">
                     {focus.title}
                   </Link>
                   <div className="mt-0.5 flex items-center gap-2 text-xs text-slate-500">
@@ -239,7 +239,7 @@ export default async function DashboardPage() {
           <div className="card">
             <div className="flex items-center justify-between border-b border-slate-200 px-5 py-4">
               <h2 className="font-semibold">Today &amp; upcoming</h2>
-              <Link href="/my-tasks" className="text-sm text-sky-600 hover:underline">
+              <Link href="/my-tasks" className="text-sm text-brand-600 hover:underline">
                 My Tasks
               </Link>
             </div>
@@ -251,7 +251,7 @@ export default async function DashboardPage() {
               <div>
                 <AgendaGroup title="Overdue" accent="bg-red-500" tasks={overdue} todayStart={todayStart} />
                 <AgendaGroup title="Due today" accent="bg-amber-500" tasks={dueToday} todayStart={todayStart} />
-                <AgendaGroup title="This week" accent="bg-sky-500" tasks={dueThisWeek} todayStart={todayStart} />
+                <AgendaGroup title="This week" accent="bg-brand-500" tasks={dueThisWeek} todayStart={todayStart} />
               </div>
             )}
           </div>
@@ -264,7 +264,7 @@ export default async function DashboardPage() {
           <div className="card p-5">
             <div className="flex items-baseline justify-between">
               <h2 className="text-xs font-semibold uppercase tracking-wide text-slate-400">This week</h2>
-              <Link href="/timesheet" className="text-xs text-sky-600 hover:underline">Timesheet</Link>
+              <Link href="/timesheet" className="text-xs text-brand-600 hover:underline">Timesheet</Link>
             </div>
             <div className="mt-2 flex items-end gap-2">
               <span className="text-3xl font-bold">{fmtHours(weekHours)}</span>
@@ -275,12 +275,12 @@ export default async function DashboardPage() {
                 <div key={i} className="flex flex-1 flex-col items-center gap-1">
                   <div className="flex h-12 w-full items-end rounded bg-slate-100">
                     <div
-                      className={`w-full rounded ${d.isToday ? "bg-sky-500" : "bg-sky-300"}`}
+                      className={`w-full rounded ${d.isToday ? "bg-brand-500" : "bg-brand-300"}`}
                       style={{ height: `${d.hours > 0 ? Math.max(8, Math.round((d.hours / peak) * 100)) : 0}%` }}
                       title={fmtHours(d.hours)}
                     />
                   </div>
-                  <span className={`text-[9px] ${d.isToday ? "font-semibold text-sky-600" : "text-slate-400"}`}>
+                  <span className={`text-[9px] ${d.isToday ? "font-semibold text-brand-600" : "text-slate-400"}`}>
                     {DAY_LABELS[i]}
                   </span>
                 </div>
@@ -288,7 +288,7 @@ export default async function DashboardPage() {
             </div>
             <div className="mt-3 flex justify-between border-t border-slate-100 pt-3 text-sm">
               <span className="text-slate-500">Completed <b className="text-green-600">{doneThisWeek}</b></span>
-              <span className="text-slate-500">Open <b className="text-sky-600">{openTasks.length}</b></span>
+              <span className="text-slate-500">Open <b className="text-brand-600">{openTasks.length}</b></span>
               <span className="text-slate-500">This month <b>{doneThisMonth}</b></span>
             </div>
           </div>
@@ -304,7 +304,7 @@ export default async function DashboardPage() {
                 Active now
                 <span className="text-sm font-normal text-slate-400">({around.length})</span>
               </h2>
-              <Link href="/messages" className="text-sm text-sky-600 hover:underline">Message</Link>
+              <Link href="/messages" className="text-sm text-brand-600 hover:underline">Message</Link>
             </div>
             <div className="p-4">
               {around.length === 0 ? (
@@ -332,7 +332,7 @@ export default async function DashboardPage() {
           <div className="card">
             <div className="flex items-center justify-between border-b border-slate-200 px-5 py-4">
               <h2 className="font-semibold">Latest updates</h2>
-              <Link href="/notifications" className="text-sm text-sky-600 hover:underline">Inbox</Link>
+              <Link href="/notifications" className="text-sm text-brand-600 hover:underline">Inbox</Link>
             </div>
             <div className="divide-y divide-slate-100">
               {notifications.length === 0 && (
@@ -342,9 +342,9 @@ export default async function DashboardPage() {
                 <Link
                   key={n.id}
                   href={n.link ?? "/notifications"}
-                  className={`flex items-start gap-2 px-5 py-3 text-sm hover:bg-slate-50 ${n.read ? "" : "bg-sky-50/40"}`}
+                  className={`flex items-start gap-2 px-5 py-3 text-sm hover:bg-slate-50 ${n.read ? "" : "bg-brand-50/40"}`}
                 >
-                  {!n.read && <span className="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-sky-500" />}
+                  {!n.read && <span className="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-brand-500" />}
                   <span className={n.read ? "ml-4" : ""}>
                     <span className="block text-slate-700">{n.message}</span>
                     <span className="text-xs text-slate-400">{fmtRelative(n.createdAt)}</span>
@@ -358,7 +358,7 @@ export default async function DashboardPage() {
           <div className="card">
             <div className="flex items-center justify-between border-b border-slate-200 px-5 py-4">
               <h2 className="font-semibold">Active projects</h2>
-              <Link href="/projects" className="text-sm text-sky-600 hover:underline">View all</Link>
+              <Link href="/projects" className="text-sm text-brand-600 hover:underline">View all</Link>
             </div>
             <div className="divide-y divide-slate-100">
               {activeProjects.length === 0 && (
@@ -427,7 +427,7 @@ function AgendaGroup({
                 </button>
               </form>
               <div className="min-w-0 flex-1">
-                <Link href={taskHref(t.id, "/dashboard")} className="block truncate text-sm font-medium hover:text-sky-700">
+                <Link href={taskHref(t.id, "/dashboard")} className="block truncate text-sm font-medium hover:text-brand-700">
                   {t.title}
                 </Link>
                 <div className="flex flex-wrap items-center gap-2 text-xs text-slate-500">
@@ -443,7 +443,7 @@ function AgendaGroup({
           );
         })}
         {tasks.length > shown.length && (
-          <Link href="/my-tasks" className="block px-5 py-2 text-xs text-sky-600 hover:bg-slate-50 hover:underline">
+          <Link href="/my-tasks" className="block px-5 py-2 text-xs text-brand-600 hover:bg-slate-50 hover:underline">
             +{tasks.length - shown.length} more in My Tasks →
           </Link>
         )}

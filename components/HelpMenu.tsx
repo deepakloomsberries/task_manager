@@ -60,7 +60,7 @@ export default function HelpMenu() {
         title="Help & how-to (press ?)"
         aria-label="Help and how-to guide"
         className={`rounded-lg p-2 leading-none hover:bg-slate-100 dark:hover:bg-slate-700 ${
-          open ? "bg-slate-100 text-sky-600 dark:bg-slate-700 dark:text-sky-400" : "text-slate-500 dark:text-slate-300"
+          open ? "bg-slate-100 text-brand-600 dark:bg-slate-700 dark:text-brand-400" : "text-slate-500 dark:text-slate-300"
         }`}
       >
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
@@ -75,14 +75,14 @@ export default function HelpMenu() {
           role="menu"
           className="absolute right-0 top-full z-50 mt-2 w-[min(20rem,calc(100vw-1.5rem))] overflow-hidden rounded-xl border border-slate-200 bg-white shadow-xl dark:border-slate-700 dark:bg-slate-800"
         >
-          <div className="border-b border-slate-100 bg-gradient-to-br from-sky-50 to-white px-4 py-3 dark:border-slate-700 dark:from-slate-800 dark:to-slate-800">
-            <div className="text-xs font-semibold uppercase tracking-wide text-sky-700 dark:text-sky-400">Help for this page</div>
+          <div className="border-b border-slate-100 bg-gradient-to-br from-brand-50 to-white px-4 py-3 dark:border-slate-700 dark:from-slate-800 dark:to-slate-800">
+            <div className="text-xs font-semibold uppercase tracking-wide text-brand-700 dark:text-brand-400">Help for this page</div>
             <a
               role="menuitem"
               href={`${GUIDE}#${main.id}`}
               target="_blank"
               rel="noopener"
-              className="mt-1 flex items-center justify-between gap-2 font-semibold text-slate-900 hover:text-sky-700 dark:text-white dark:hover:text-sky-300"
+              className="mt-1 flex items-center justify-between gap-2 font-semibold text-slate-900 hover:text-brand-700 dark:text-white dark:hover:text-brand-300"
             >
               <span>📖 {main.title}</span>
               <span aria-hidden className="text-slate-400">↗</span>
@@ -119,7 +119,7 @@ export default function HelpMenu() {
               <span aria-hidden className="w-4 text-center">❓</span>
               <span className="flex-1">Troubleshooting &amp; FAQ</span>
             </a>
-            <a role="menuitem" href={GUIDE} target="_blank" rel="noopener" className={`${item} font-medium text-sky-700 dark:text-sky-300`}>
+            <a role="menuitem" href={GUIDE} target="_blank" rel="noopener" className={`${item} font-medium text-brand-700 dark:text-brand-300`}>
               <span aria-hidden className="w-4 text-center">📘</span>
               <span className="flex-1">Open the full guide</span>
             </a>

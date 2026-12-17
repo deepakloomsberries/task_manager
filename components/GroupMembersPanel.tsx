@@ -97,7 +97,7 @@ export default function GroupMembersPanel({
                     type="checkbox"
                     checked={selected.has(u.id)}
                     onChange={() => toggle(u.id)}
-                    className="h-4 w-4 shrink-0 rounded border-slate-300 text-sky-600 focus:ring-sky-500"
+                    className="h-4 w-4 shrink-0 rounded border-slate-300 text-brand-600 focus:ring-brand-500"
                   />
                   <UserAvatar user={u} size={28} />
                   <span className="min-w-0 flex-1 truncate text-sm">{u.name}</span>
@@ -124,7 +124,7 @@ export default function GroupMembersPanel({
               <span className="text-xs font-semibold uppercase tracking-wide text-slate-400">
                 {members.length} member{members.length === 1 ? "" : "s"}
               </span>
-              <button type="button" onClick={() => setShowAdd(true)} className="text-xs font-medium text-sky-600 hover:underline">
+              <button type="button" onClick={() => setShowAdd(true)} className="text-xs font-medium text-brand-600 hover:underline">
                 + Add
               </button>
             </div>

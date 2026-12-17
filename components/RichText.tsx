@@ -24,7 +24,7 @@ export function renderRich(
             href={part}
             target="_blank"
             rel="noreferrer"
-            className={`underline ${opts.mine ? "text-white" : "text-sky-600"}`}
+            className={`underline ${opts.mine ? "text-white" : "text-brand-600"}`}
           >
             {part}
           </a>
@@ -51,7 +51,7 @@ export function renderRich(
       <span
         key={key++}
         className={`rounded px-1 font-medium ${
-          opts.mine ? "bg-white/25 text-white" : "bg-sky-100 text-sky-700"
+          opts.mine ? "bg-white/25 text-white" : "bg-brand-100 text-brand-700"
         }`}
       >
         @{m[2]}

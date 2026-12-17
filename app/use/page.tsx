@@ -6,8 +6,9 @@ import { CopyLink, MarkDone, PathProgress, PrintGuide, StepTick } from "./Progre
 import { CATEGORIES, FAQS, GLOSSARY, QUICK_STARTS, WHATS_NEW, type Article, type Audience } from "./content";
 import { appPathFor } from "@/lib/guideLinks";
 import shots from "./shots.json";
+import BrandLogo from "@/components/BrandLogo";
 
-const TITLE = "How to use Looms & Berries Tasks — Guide";
+const TITLE = "How to use Donetella Tasks — Guide";
 const DESCRIPTION =
   "Step-by-step guide with annotated screenshots: tasks, timers, timesheets, projects, chat, notes, workload, reports and admin.";
 
@@ -19,7 +20,7 @@ export const metadata: Metadata = {
     title: TITLE,
     description: DESCRIPTION,
     url: "/use",
-    siteName: "Looms & Berries Tasks",
+    siteName: "Donetella Tasks",
     type: "website",
     images: [{ url: "/guide/dashboard.jpg", width: 2880, height: 1800, alt: "Dashboard" }],
   },
@@ -37,7 +38,7 @@ const GUIDE_CSS = `
       `;
 
 const AUDIENCE_STYLE: Record<Audience, string> = {
-  Everyone: "bg-sky-50 text-sky-700 ring-sky-200 dark:bg-sky-950/50 dark:text-sky-300 dark:ring-sky-900",
+  Everyone: "bg-brand-50 text-brand-700 ring-brand-200 dark:bg-brand-950/50 dark:text-brand-300 dark:ring-brand-900",
   Managers: "bg-amber-50 text-amber-700 ring-amber-200 dark:bg-amber-950/40 dark:text-amber-300 dark:ring-amber-900",
   Admins: "bg-violet-50 text-violet-700 ring-violet-200 dark:bg-violet-950/40 dark:text-violet-300 dark:ring-violet-900",
 };
@@ -119,7 +120,7 @@ function ArticleBlock({ a, category }: { a: Article; category: string }) {
       <div className="mt-4 flex flex-wrap items-center gap-3 print:hidden">
         <MarkDone id={a.id} />
         {appPath && (
-          <Link href={appPath} className="text-xs font-medium text-sky-700 hover:underline dark:text-sky-400">
+          <Link href={appPath} className="text-xs font-medium text-brand-700 hover:underline dark:text-brand-400">
             Try it in the app →
           </Link>
         )}
@@ -142,9 +143,9 @@ export default function GuidePage() {
       {/* Nav */}
       <header className="sticky top-0 z-30 border-b border-slate-200 bg-white/90 backdrop-blur print:hidden dark:border-slate-800 dark:bg-slate-950/90">
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-2 px-4 py-3 sm:px-6">
-          <Link href="/about" className="whitespace-nowrap text-base font-bold sm:text-lg">
-            Looms <span className="text-sky-600">&amp;</span> Berries
-            <span className="ml-1.5 font-normal text-slate-400">Guide</span>
+          <Link href="/about" className="flex items-center whitespace-nowrap text-base sm:text-lg">
+            <BrandLogo />
+            <span className="ml-2 text-slate-400">Guide</span>
           </Link>
           <nav className="flex items-center gap-1 text-sm font-medium sm:gap-2">
             <Link href="/about" className="hidden rounded-lg px-3 py-2 text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800 sm:block">
@@ -163,12 +164,12 @@ export default function GuidePage() {
       </header>
 
       {/* Hero */}
-      <section className="relative overflow-hidden border-b border-slate-200 bg-gradient-to-b from-sky-50 to-white print:border-0 print:bg-none dark:border-slate-800 dark:from-slate-900 dark:to-slate-950">
+      <section className="relative overflow-hidden border-b border-slate-200 bg-gradient-to-b from-brand-50 to-white print:border-0 print:bg-none dark:border-slate-800 dark:from-slate-900 dark:to-slate-950">
         <div className="mx-auto max-w-3xl px-5 py-14 text-center sm:py-20 print:py-6">
-          <span className="inline-flex items-center gap-2 rounded-full bg-white px-3 py-1 text-xs font-medium text-sky-700 shadow-sm ring-1 ring-sky-100 print:hidden dark:bg-slate-900 dark:text-sky-300 dark:ring-slate-700">
+          <span className="inline-flex items-center gap-2 rounded-full bg-white px-3 py-1 text-xs font-medium text-brand-700 shadow-sm ring-1 ring-brand-100 print:hidden dark:bg-slate-900 dark:text-brand-300 dark:ring-slate-700">
             📘 Knowledge base · {articleCount} guides
           </span>
-          <h1 className="mt-5 text-4xl font-bold tracking-tight sm:text-5xl">How to use Looms &amp; Berries Tasks</h1>
+          <h1 className="mt-5 text-4xl font-bold tracking-tight sm:text-5xl">How to use Donetella Tasks</h1>
           <p className="mx-auto mt-4 max-w-xl text-lg text-slate-600 dark:text-slate-300">
             Real screenshots with numbered arrows showing exactly where to click. Press{" "}
             <b className="whitespace-nowrap">▶ Step by step</b> on any picture to be walked through it.
@@ -198,10 +199,10 @@ export default function GuidePage() {
                 {qs.steps.map((s, i) => (
                   <li key={s.href}>
                     <a href={s.href} className="group flex items-center gap-3 rounded-lg px-2 py-1.5 text-sm hover:bg-slate-50 dark:hover:bg-slate-800">
-                      <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-slate-100 text-xs font-semibold text-slate-600 group-hover:bg-sky-600 group-hover:text-white dark:bg-slate-800 dark:text-slate-300">
+                      <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-slate-100 text-xs font-semibold text-slate-600 group-hover:bg-brand-600 group-hover:text-white dark:bg-slate-800 dark:text-slate-300">
                         {i + 1}
                       </span>
-                      <span className="text-slate-700 group-hover:text-sky-700 dark:text-slate-200 dark:group-hover:text-sky-300">{s.label}</span>
+                      <span className="text-slate-700 group-hover:text-brand-700 dark:text-slate-200 dark:group-hover:text-brand-300">{s.label}</span>
                       <StepTick id={s.href.slice(1)} />
                     </a>
                   </li>
@@ -217,7 +218,7 @@ export default function GuidePage() {
             <a
               key={c.id}
               href={`#${c.id}`}
-              className="rounded-xl border border-slate-200 p-4 transition hover:-translate-y-0.5 hover:border-sky-300 hover:shadow-md dark:border-slate-700 dark:hover:border-sky-700"
+              className="rounded-xl border border-slate-200 p-4 transition hover:-translate-y-0.5 hover:border-brand-300 hover:shadow-md dark:border-slate-700 dark:hover:border-brand-700"
             >
               <div className="text-2xl">{c.icon}</div>
               <div className="mt-2 font-semibold">{c.title}</div>
@@ -269,7 +270,7 @@ export default function GuidePage() {
           <nav aria-label="Guide contents" className="sticky top-24 max-h-[calc(100vh-7rem)] overflow-y-auto pb-6 pr-2 text-sm">
             {CATEGORIES.map((c) => (
               <div key={c.id} data-toc-category className="mb-5">
-                <a href={`#${c.id}`} className="font-semibold text-slate-900 hover:text-sky-700 dark:text-slate-100">
+                <a href={`#${c.id}`} className="font-semibold text-slate-900 hover:text-brand-700 dark:text-slate-100">
                   {c.icon} {c.title}
                 </a>
                 <ul className="mt-2 space-y-1 border-l border-slate-200 dark:border-slate-700">
@@ -325,16 +326,16 @@ export default function GuidePage() {
           {/* What's new */}
           <section id="whats-new" data-hide-when-searching className="scroll-mt-20 border-t border-slate-200 pt-12 dark:border-slate-800">
             <h2 className="text-2xl font-bold tracking-tight sm:text-3xl">✨ What&apos;s new</h2>
-            <ol className="mt-6 space-y-4 border-l-2 border-sky-100 pl-6 dark:border-sky-900">
+            <ol className="mt-6 space-y-4 border-l-2 border-brand-100 pl-6 dark:border-brand-900">
               {WHATS_NEW.map((w) => (
                 <li key={w.title} className="relative break-inside-avoid">
-                  <span className="absolute -left-[31px] top-1.5 h-3 w-3 rounded-full border-2 border-white bg-sky-500 dark:border-slate-950" />
+                  <span className="absolute -left-[31px] top-1.5 h-3 w-3 rounded-full border-2 border-white bg-brand-500 dark:border-slate-950" />
                   <div className="text-xs font-medium text-slate-400">{w.date}</div>
                   <div className="font-semibold">{w.title}</div>
                   <p className="text-sm text-slate-600 dark:text-slate-300">
                     {w.body}{" "}
                     {w.link && (
-                      <a href={`#${w.link}`} className="whitespace-nowrap text-sky-700 hover:underline dark:text-sky-400">
+                      <a href={`#${w.link}`} className="whitespace-nowrap text-brand-700 hover:underline dark:text-brand-400">
                         {titleOf.get(w.link) ? "How it works →" : ""}
                       </a>
                     )}
@@ -393,16 +394,16 @@ export default function GuidePage() {
             </div>
           </section>
 
-          <section className="mt-14 rounded-2xl bg-gradient-to-br from-slate-900 to-sky-900 p-8 text-center text-white print:hidden">
+          <section className="mt-14 rounded-2xl bg-gradient-to-br from-slate-900 to-brand-900 p-8 text-center text-white print:hidden">
             <h2 className="text-2xl font-bold">Still stuck?</h2>
-            <p className="mx-auto mt-2 max-w-md text-sky-50/90">
+            <p className="mx-auto mt-2 max-w-md text-brand-50/90">
               Message your manager or an admin from inside the app — or email us and we&apos;ll help.
             </p>
             <div className="mt-5 flex flex-wrap justify-center gap-3">
-              <Link href="/dashboard" className="rounded-lg bg-white px-5 py-2.5 font-semibold text-sky-800 hover:bg-sky-50">
+              <Link href="/dashboard" className="rounded-lg bg-white px-5 py-2.5 font-semibold text-brand-800 hover:bg-brand-50">
                 Open the app
               </Link>
-              <a href="mailto:sales@loomsberries.com?subject=Help%20with%20Looms%20%26%20Berries%20Tasks" className="rounded-lg border border-white/40 px-5 py-2.5 font-semibold hover:bg-white/10">
+              <a href="mailto:sales@loomsberries.com?subject=Help%20with%20Donetella%20Tasks" className="rounded-lg border border-white/40 px-5 py-2.5 font-semibold hover:bg-white/10">
                 Email support
               </a>
             </div>
@@ -412,7 +413,7 @@ export default function GuidePage() {
 
       <footer className="border-t border-slate-200 py-8 print:hidden dark:border-slate-800">
         <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-5 text-sm text-slate-500 dark:text-slate-400 sm:px-6">
-          <span>© {new Date().getFullYear()} Looms &amp; Berries Tasks · Screenshots use fictional demo data.</span>
+          <span>© {new Date().getFullYear()} Donetella Tasks · Screenshots use fictional demo data.</span>
           <div className="flex gap-4">
             <Link href="/about" className="hover:text-slate-700 dark:hover:text-slate-200">About</Link>
             <Link href="/login" className="hover:text-slate-700 dark:hover:text-slate-200">Sign in →</Link>

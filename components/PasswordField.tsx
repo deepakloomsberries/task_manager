@@ -71,7 +71,7 @@ export default function PasswordField({
                 setVisible(true);
               }}
               title="Generate a strong password"
-              className="rounded px-1.5 py-0.5 text-[11px] font-medium text-sky-600 hover:bg-sky-50"
+              className="rounded px-1.5 py-0.5 text-[11px] font-medium text-brand-600 hover:bg-brand-50"
             >
               Generate
             </button>

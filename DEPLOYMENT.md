@@ -192,7 +192,7 @@ SMTP_HOST="smtp.gmail.com"
 SMTP_PORT="465"
 SMTP_USER="your-address@gmail.com"
 SMTP_PASS="the16charapppassword"
-SMTP_FROM="Looms & Berries Tasks <your-address@gmail.com>"
+SMTP_FROM="Donetella Tasks <your-address@gmail.com>"
 ```
 
 Common configuration errors (both occurred during the original deployment):
@@ -270,7 +270,7 @@ Content:
 
 ```ini
 [Unit]
-Description=Looms & Berries Task Manager
+Description=Donetella Task Manager
 After=network.target
 
 [Service]

@@ -76,7 +76,7 @@ export default function VersionsDialog({ fileId, name, onClose }: { fileId: numb
                         load();
                       })
                     }
-                    className="text-xs text-sky-700 hover:underline"
+                    className="text-xs text-brand-700 hover:underline"
                   >
                     Restore
                   </button>

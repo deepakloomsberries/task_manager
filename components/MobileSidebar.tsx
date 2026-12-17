@@ -49,7 +49,7 @@ export default function MobileSidebar({
           <path d="M4 6h16M4 12h16M4 18h16" />
         </svg>
         {hasUnread && (
-          <span className="absolute right-1.5 top-1.5 h-2.5 w-2.5 rounded-full bg-sky-600 ring-2 ring-white dark:ring-slate-800" />
+          <span className="absolute right-1.5 top-1.5 h-2.5 w-2.5 rounded-full bg-brand-600 ring-2 ring-white dark:ring-slate-800" />
         )}
       </button>
 

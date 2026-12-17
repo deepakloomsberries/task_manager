@@ -97,7 +97,7 @@ export default function LongTimerPrompt({
           <div className="font-semibold">Still working on this?</div>
           <p className="mt-0.5 text-sm text-slate-600 dark:text-slate-300">
             Your timer on{" "}
-            <Link href={`/tasks/${taskId}`} className="font-medium text-sky-700 hover:underline dark:text-sky-400">
+            <Link href={`/tasks/${taskId}`} className="font-medium text-brand-700 hover:underline dark:text-brand-400">
               {title}
             </Link>{" "}
             has been running for <span className="font-mono font-semibold tabular-nums">{fmtDuration(elapsedMs / 1000)}</span>.

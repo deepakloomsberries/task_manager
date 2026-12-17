@@ -72,7 +72,7 @@ export default async function DocsAdmin() {
                   </span>
                 </div>
                 <div className="mt-1 h-1.5 rounded-full bg-slate-100 dark:bg-slate-700">
-                  <div className="h-full rounded-full bg-sky-500" style={{ width: `${total ? Math.max(1, (p.size / total) * 100) : 0}%` }} />
+                  <div className="h-full rounded-full bg-brand-500" style={{ width: `${total ? Math.max(1, (p.size / total) * 100) : 0}%` }} />
                 </div>
               </li>
             ))}
@@ -121,7 +121,7 @@ export default async function DocsAdmin() {
               {publicFiles.map((a) => (
                 <tr key={a.id}>
                   <td className="td">
-                    <a href={`/documents?share=${a.id}&tab=public`} className="font-medium text-sky-700 hover:underline">
+                    <a href={`/documents?share=${a.id}&tab=public`} className="font-medium text-brand-700 hover:underline">
                       {a.originalName}
                     </a>
                     {a.sharePasswordHash && <span className="ml-1 text-xs" title="Password-protected">🔑</span>}

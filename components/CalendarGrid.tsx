@@ -118,14 +118,14 @@ export default function CalendarGrid({
             onDragLeave={() => setDragOver((d) => (d === day ? null : d))}
             onDrop={(e) => onDrop(e, day)}
             className={`min-h-28 border-b border-r border-slate-100 p-2 transition-colors ${
-              day === null ? "bg-slate-50/50" : dragOver === day ? "bg-sky-50" : ""
+              day === null ? "bg-slate-50/50" : dragOver === day ? "bg-brand-50" : ""
             }`}
           >
             {day !== null && (
               <>
                 <div
                   className={`mb-1 inline-flex h-6 w-6 items-center justify-center rounded-full text-xs font-medium ${
-                    todayDay === day ? "bg-sky-600 text-white" : "text-slate-500"
+                    todayDay === day ? "bg-brand-600 text-white" : "text-slate-500"
                   }`}
                 >
                   {day}

@@ -45,7 +45,7 @@ export default function ChecklistEditor({
             type="checkbox"
             checked={it.done}
             onChange={() => toggle(i)}
-            className="h-4 w-4 shrink-0 cursor-pointer rounded border-slate-300 text-sky-600 focus:ring-sky-500"
+            className="h-4 w-4 shrink-0 cursor-pointer rounded border-slate-300 text-brand-600 focus:ring-brand-500"
           />
           <input
             ref={(el) => {

@@ -117,12 +117,12 @@ export default async function PortalTask(
                     href={a.storedName ? `/api/portal/files/${a.id}` : a.externalUrl!}
                     target="_blank"
                     rel="noreferrer"
-                    className="block truncate text-sky-700 hover:underline dark:text-sky-400"
+                    className="block truncate text-brand-700 hover:underline dark:text-brand-400"
                   >
                     {a.originalName}
                   </a>
                   <span className="text-xs text-slate-400">
-                    {a.clientContactId ? `From you${a.clientContact ? ` (${a.clientContact.name})` : ""}` : "From Looms & Berries"} ·{" "}
+                    {a.clientContactId ? `From you${a.clientContact ? ` (${a.clientContact.name})` : ""}` : "From Donetella"} ·{" "}
                     {fmtRelative(a.createdAt)}
                     {a.storedName && ` · ${fmtSize(a.size)}`}
                   </span>
@@ -174,7 +174,7 @@ export default async function PortalTask(
               <div key={c.id} className={`flex ${mine ? "justify-end" : ""}`}>
                 <div className={`max-w-[85%] rounded-lg px-3 py-2 text-sm ${mine ? "bg-violet-50 dark:bg-violet-950/30" : "bg-slate-50 dark:bg-slate-700/50"}`}>
                   <div className="mb-0.5 text-xs text-slate-500">
-                    <b>{c.user ? `${c.user.name} · Looms & Berries` : c.contact?.name ?? "You"}</b> · {fmtRelative(c.createdAt)}
+                    <b>{c.user ? `${c.user.name} · Donetella` : c.contact?.name ?? "You"}</b> · {fmtRelative(c.createdAt)}
                   </div>
                   <div className="whitespace-pre-wrap break-words">{c.body}</div>
                 </div>

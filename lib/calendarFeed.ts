@@ -84,5 +84,5 @@ export async function feedFor(token: string, now: Date = new Date()): Promise<st
   if (!/^[A-Za-z0-9_-]{20,}$/.test(token)) return null;
   const user = await db.user.findUnique({ where: { calendarToken: token }, select: { id: true, name: true, active: true, companyId: true } });
   if (!user || !user.active) return null;
-  return buildCalendar(`Looms & Berries — ${user.name}`, await feedEvents(user, now), now);
+  return buildCalendar(`Donetella — ${user.name}`, await feedEvents(user, now), now);
 }

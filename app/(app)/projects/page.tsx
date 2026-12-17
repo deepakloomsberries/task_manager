@@ -79,7 +79,7 @@ export default async function ProjectsPage(
               />
               <p className="mt-1 text-xs text-slate-400">
                 Templates are managed on the{" "}
-                <Link href="/templates" className="text-sky-600 hover:underline">
+                <Link href="/templates" className="text-brand-600 hover:underline">
                   Templates
                 </Link>{" "}
                 page.
@@ -122,7 +122,7 @@ export default async function ProjectsPage(
                   <span>{pct}%</span>
                 </div>
                 <div className="h-1.5 overflow-hidden rounded-full bg-slate-100">
-                  <div className="h-full rounded-full bg-sky-500" style={{ width: `${pct}%` }} />
+                  <div className="h-full rounded-full bg-brand-500" style={{ width: `${pct}%` }} />
                 </div>
               </div>
               <div className="mt-3 flex justify-between text-xs text-slate-400">

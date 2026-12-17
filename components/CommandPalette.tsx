@@ -217,7 +217,7 @@ export default function CommandPalette() {
                   onMouseEnter={() => setActive(i)}
                   onClick={it.run}
                   className={`flex w-full items-center gap-3 px-4 py-2.5 text-left text-sm ${
-                    i === active ? "bg-sky-50 dark:bg-sky-950/40" : ""
+                    i === active ? "bg-brand-50 dark:bg-brand-950/40" : ""
                   }`}
                 >
                   <span className="w-5 text-center text-slate-400">{it.icon}</span>

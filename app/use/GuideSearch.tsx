@@ -100,7 +100,7 @@ export default function GuideSearch() {
           }}
           placeholder="Search the guide — e.g. timer, approve, translate…"
           aria-label="Search the guide"
-          className="w-full rounded-xl border border-slate-300 bg-white py-3.5 pl-11 pr-24 text-base text-slate-900 shadow-sm outline-none ring-sky-500/30 placeholder:text-slate-400 focus:border-sky-500 focus:ring-4 dark:border-slate-600 dark:bg-slate-900 dark:text-slate-100"
+          className="w-full rounded-xl border border-slate-300 bg-white py-3.5 pl-11 pr-24 text-base text-slate-900 shadow-sm outline-none ring-brand-500/30 placeholder:text-slate-400 focus:border-brand-500 focus:ring-4 dark:border-slate-600 dark:bg-slate-900 dark:text-slate-100"
         />
         <span className="pointer-events-none absolute right-4 top-1/2 -translate-y-1/2 text-xs text-slate-400">
           {count === null ? (
@@ -119,7 +119,7 @@ export default function GuideSearch() {
             aria-pressed={audience === a.value}
             className={`rounded-full px-3 py-1 text-xs font-medium ring-1 ring-inset transition ${
               audience === a.value
-                ? "bg-sky-600 text-white ring-sky-600"
+                ? "bg-brand-600 text-white ring-brand-600"
                 : "bg-white text-slate-600 ring-slate-200 hover:bg-slate-50 dark:bg-slate-900 dark:text-slate-300 dark:ring-slate-700 dark:hover:bg-slate-800"
             }`}
           >

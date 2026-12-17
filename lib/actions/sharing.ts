@@ -220,7 +220,7 @@ export async function sendFileLink(
   const link = r.info.linkLive && r.info.token ? `${base}/f/${r.info.token}` : `${base}/documents?file=${id}`;
   const esc = (t: string) => t.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
   const lines = [
-    `<b>${esc(user.name)}</b> from Looms &amp; Berries shared a file with you: <b>${esc(r.info.name)}</b>`,
+    `<b>${esc(user.name)}</b> from Donetella shared a file with you: <b>${esc(r.info.name)}</b>`,
     ...(note.trim() ? [`<i>"${esc(note.trim().slice(0, 1000))}"</i>`] : []),
     ...(r.info.hasPassword ? ["The link is password-protected — ask the sender for the password."] : []),
   ];

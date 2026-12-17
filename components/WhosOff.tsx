@@ -24,7 +24,7 @@ export default async function WhosOff({ user }: { user: { id: number; companyId:
     <div className="card">
       <div className="flex items-baseline justify-between border-b border-slate-100 px-5 py-4 dark:border-slate-700">
         <h2 className="font-semibold">🌴 Who&apos;s off today</h2>
-        <Link href="/leave" className="text-sm text-sky-600 hover:underline">
+        <Link href="/leave" className="text-sm text-brand-600 hover:underline">
           Leave
         </Link>
       </div>
@@ -42,7 +42,7 @@ export default async function WhosOff({ user }: { user: { id: number; companyId:
               <li key={l.id} className="flex items-center gap-2 text-sm">
                 <UserAvatar user={l.user} size={26} />
                 <span className="flex-1 truncate">
-                  <Link href={`/people/${l.user.id}`} className="font-medium hover:text-sky-700">
+                  <Link href={`/people/${l.user.id}`} className="font-medium hover:text-brand-700">
                     {l.user.name}
                   </Link>{" "}
                   <span className="text-slate-400">

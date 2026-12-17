@@ -496,7 +496,7 @@ export default async function TaskDetailPage(
                 <dt className="text-xs text-slate-500">Project</dt>
                 <dd className="mt-0.5 font-medium">
                   {task.project ? (
-                    <Link href={`/projects/${task.project.id}`} className="text-sky-700 hover:underline">
+                    <Link href={`/projects/${task.project.id}`} className="text-brand-700 hover:underline">
                       {task.project.name}
                     </Link>
                   ) : (
@@ -508,7 +508,7 @@ export default async function TaskDetailPage(
                 <dt className="text-xs text-slate-500">Assignee</dt>
                 <dd className="mt-0.5 font-medium">
                   {task.assignee ? (
-                    <Link href={`/people/${task.assignee.id}`} className="hover:text-sky-700 hover:underline">
+                    <Link href={`/people/${task.assignee.id}`} className="hover:text-brand-700 hover:underline">
                       {task.assignee.name}
                     </Link>
                   ) : (
@@ -533,7 +533,7 @@ export default async function TaskDetailPage(
                       })}
                       target="_blank"
                       rel="noopener"
-                      className="mt-0.5 block text-xs font-normal text-sky-700 hover:underline dark:text-sky-400"
+                      className="mt-0.5 block text-xs font-normal text-brand-700 hover:underline dark:text-brand-400"
                       title="Add this due date to your Google Calendar"
                     >
                       ＋ Google Calendar
@@ -550,7 +550,7 @@ export default async function TaskDetailPage(
               <div>
                 <dt className="text-xs text-slate-500">Created by</dt>
                 <dd className="mt-0.5 font-medium">
-                  <Link href={`/people/${task.createdBy.id}`} className="hover:text-sky-700 hover:underline">
+                  <Link href={`/people/${task.createdBy.id}`} className="hover:text-brand-700 hover:underline">
                     {task.createdBy.name}
                   </Link>
                 </dd>
@@ -573,7 +573,7 @@ export default async function TaskDetailPage(
                   </span>
                 )}
                 {task.collaborators.map((c) => (
-                  <span key={c.userId} className="flex items-center gap-1.5 rounded-full bg-sky-50 px-2 py-1 text-xs ring-1 ring-sky-100">
+                  <span key={c.userId} className="flex items-center gap-1.5 rounded-full bg-brand-50 px-2 py-1 text-xs ring-1 ring-brand-100">
                     <Link href={`/people/${c.userId}`} className="flex items-center gap-1.5 hover:underline">
                       <UserAvatar user={c.user} size={20} presence={c.user} />
                       {c.user.name}
@@ -787,7 +787,7 @@ export default async function TaskDetailPage(
                 type="checkbox"
                 name="reviewRequired"
                 defaultChecked={task.reviewRequired}
-                className="mt-0.5 h-4 w-4 rounded border-slate-300 text-sky-600 focus:ring-sky-500"
+                className="mt-0.5 h-4 w-4 rounded border-slate-300 text-brand-600 focus:ring-brand-500"
               />
               <span className="text-sm">
                 <span className="font-medium">Review required</span>
@@ -843,7 +843,7 @@ export default async function TaskDetailPage(
                 <div className="mb-5">
                   <div className="h-2 overflow-hidden rounded-full bg-slate-100">
                     <div
-                      className={`h-full rounded-full ${over ? "bg-red-500" : "bg-sky-500"}`}
+                      className={`h-full rounded-full ${over ? "bg-red-500" : "bg-brand-500"}`}
                       style={{ width: `${pct}%` }}
                     />
                   </div>
@@ -870,7 +870,7 @@ export default async function TaskDetailPage(
                       </span>
                     </div>
                     <div className="h-1.5 overflow-hidden rounded-full bg-slate-100">
-                      <div className="h-full rounded-full bg-sky-500" style={{ width: `${pct}%` }} />
+                      <div className="h-full rounded-full bg-brand-500" style={{ width: `${pct}%` }} />
                     </div>
                   </div>
                 </div>
@@ -898,7 +898,7 @@ export default async function TaskDetailPage(
                         </span>
                       </span>
                       {e.source === "timer" && (
-                        <span title="Tracked with the task timer" className="badge shrink-0 bg-sky-100 text-sky-700 !px-1.5 !py-0 text-[10px]">
+                        <span title="Tracked with the task timer" className="badge shrink-0 bg-brand-100 text-brand-700 !px-1.5 !py-0 text-[10px]">
                           ⏱
                         </span>
                       )}
@@ -933,7 +933,7 @@ export default async function TaskDetailPage(
                     <span title={done ? "Done" : "Not done"}>{done ? "✅" : "⛔"}</span>
                     <Link
                       href={`/tasks/${b.id}`}
-                      className={`flex-1 text-sm hover:text-sky-700 ${done ? "text-slate-400 line-through" : "font-medium"}`}
+                      className={`flex-1 text-sm hover:text-brand-700 ${done ? "text-slate-400 line-through" : "font-medium"}`}
                     >
                       {b.title}
                     </Link>
@@ -983,7 +983,7 @@ export default async function TaskDetailPage(
                   return (
                     <div key={b.id} className="flex items-center gap-3">
                       <span>↳</span>
-                      <Link href={`/tasks/${b.id}`} className="flex-1 text-sm font-medium hover:text-sky-700">
+                      <Link href={`/tasks/${b.id}`} className="flex-1 text-sm font-medium hover:text-brand-700">
                         {b.title}
                       </Link>
                       <span className={`badge ${bs.badge}`}>{bs.label}</span>
@@ -1040,7 +1040,7 @@ export default async function TaskDetailPage(
                 <Link
                   href={`/tasks/${s.id}?back=${encodeURIComponent(backTo)}`}
                   prefetch={false}
-                  className={`flex-1 text-sm hover:text-sky-700 ${
+                  className={`flex-1 text-sm hover:text-brand-700 ${
                     s.status === "DONE" ? "text-slate-400 line-through" : "font-medium"
                   }`}
                 >
@@ -1101,7 +1101,7 @@ export default async function TaskDetailPage(
                   href={isLink ? a.externalUrl! : `/api/files/${a.id}`}
                   target="_blank"
                   rel={isLink ? "noreferrer" : undefined}
-                  className="block truncate text-sm font-medium text-sky-700 hover:underline"
+                  className="block truncate text-sm font-medium text-brand-700 hover:underline"
                 >
                   {a.originalName}
                 </a>
@@ -1142,7 +1142,7 @@ export default async function TaskDetailPage(
               {!isLink && (
                 <a
                   href={`/api/files/${a.id}?download=1`}
-                  className="text-xs text-sky-600 hover:underline"
+                  className="text-xs text-brand-600 hover:underline"
                 >
                   Download
                 </a>

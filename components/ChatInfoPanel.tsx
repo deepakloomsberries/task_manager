@@ -98,7 +98,7 @@ export default function ChatInfoPanel({
             onClick={() => setTab(t)}
             className={`flex-1 border-b-2 py-2 text-xs font-medium capitalize transition-colors ${
               tab === t
-                ? "border-sky-600 text-sky-600"
+                ? "border-brand-600 text-brand-600"
                 : "border-transparent text-slate-500 hover:text-slate-700 dark:hover:text-slate-300"
             }`}
           >
@@ -172,7 +172,7 @@ export default function ChatInfoPanel({
                   rel="noreferrer"
                   className="block rounded-lg px-2 py-2 text-sm hover:bg-slate-50 dark:hover:bg-slate-700/50"
                 >
-                  <span className="block truncate text-sky-600 underline dark:text-sky-400">{l.url}</span>
+                  <span className="block truncate text-brand-600 underline dark:text-brand-400">{l.url}</span>
                   <span className="text-xs text-slate-400">{dateLabel(l.at)}</span>
                 </a>
               ))}

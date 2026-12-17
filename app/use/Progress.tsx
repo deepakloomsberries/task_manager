@@ -108,7 +108,7 @@ export function CopyLink({ id }: { id: string }) {
         setCopied(true);
         setTimeout(() => setCopied(false), 1500);
       }}
-      className="text-xs text-slate-400 hover:text-sky-700 print:hidden dark:hover:text-sky-300"
+      className="text-xs text-slate-400 hover:text-brand-700 print:hidden dark:hover:text-brand-300"
       title="Copy a link to this guide"
     >
       {copied ? "✓ Link copied" : "🔗 Copy link"}

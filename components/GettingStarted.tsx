@@ -24,7 +24,7 @@ export default async function GettingStarted({
 
   return (
     <section className="card overflow-hidden" aria-label="Getting started">
-      <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 bg-gradient-to-r from-sky-50 to-white px-5 py-4 dark:border-slate-700 dark:from-sky-950/40 dark:to-slate-800">
+      <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 bg-gradient-to-r from-brand-50 to-white px-5 py-4 dark:border-slate-700 dark:from-brand-950/40 dark:to-slate-800">
         <div>
           <h2 className="font-semibold">👋 Getting started, {user.name.split(" ")[0]}</h2>
           <p className="text-sm text-slate-500 dark:text-slate-400">
@@ -39,7 +39,7 @@ export default async function GettingStarted({
         </div>
       </div>
       <div className="h-1.5 bg-slate-100 dark:bg-slate-700">
-        <div className="h-full bg-sky-500 transition-all" style={{ width: `${pct}%` }} />
+        <div className="h-full bg-brand-500 transition-all" style={{ width: `${pct}%` }} />
       </div>
       {/* Cells draw their own right/bottom rules; the -m-px hides the outer ones. */}
       <ol className="-mb-px -mr-px grid sm:grid-cols-2 lg:grid-cols-3">
@@ -57,14 +57,14 @@ export default async function GettingStarted({
               {s.done ? (
                 <div className="text-sm font-medium text-slate-400 line-through">{s.label}</div>
               ) : (
-                <Link href={s.href} className="text-sm font-medium hover:text-sky-700 dark:hover:text-sky-300">
+                <Link href={s.href} className="text-sm font-medium hover:text-brand-700 dark:hover:text-brand-300">
                   {s.label} →
                 </Link>
               )}
               <p className="text-xs text-slate-500 dark:text-slate-400">
                 {s.hint}{" "}
                 {!s.done && (
-                  <a href={`/use#${s.guide}`} target="_blank" rel="noopener" className="text-sky-700 hover:underline dark:text-sky-400">
+                  <a href={`/use#${s.guide}`} target="_blank" rel="noopener" className="text-brand-700 hover:underline dark:text-brand-400">
                     Show me how
                   </a>
                 )}

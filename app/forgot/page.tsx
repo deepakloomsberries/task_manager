@@ -23,7 +23,7 @@ export default async function ForgotPasswordPage(
   const error = searchParams.error ? ERRORS[searchParams.error] : null;
 
   return (
-    <main className="flex min-h-screen items-center justify-center bg-gradient-to-br from-sky-50 via-slate-50 to-slate-100 p-4">
+    <main className="flex min-h-screen items-center justify-center bg-gradient-to-br from-brand-50 via-slate-50 to-slate-100 p-4">
       <div className="card w-full max-w-md p-8">
         <div className="mb-6 text-center">
           {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -61,7 +61,7 @@ export default async function ForgotPasswordPage(
           </form>
         ) : (
           <>
-            <div className="mb-4 rounded-lg border border-sky-200 bg-sky-50 px-4 py-3 text-sm text-sky-700">
+            <div className="mb-4 rounded-lg border border-brand-200 bg-brand-50 px-4 py-3 text-sm text-brand-700">
               If an account exists for <b>{email || "that email"}</b>, we&apos;ve emailed a 6-digit
               code. It expires in 15 minutes.
             </div>
@@ -89,7 +89,7 @@ export default async function ForgotPasswordPage(
             </form>
             <form action={requestPasswordReset} className="mt-3">
               <input type="hidden" name="email" value={email} />
-              <button type="submit" className="w-full text-center text-xs text-sky-600 hover:underline">
+              <button type="submit" className="w-full text-center text-xs text-brand-600 hover:underline">
                 Didn&apos;t get it? Resend code
               </button>
             </form>

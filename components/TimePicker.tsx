@@ -128,7 +128,7 @@ export default function TimePicker({
             onChange={(e) => setText(e.target.value)}
             onKeyDown={onInputKey}
             placeholder="Type or pick…"
-            className="mb-1 w-full rounded-md border border-slate-200 px-2.5 py-1.5 text-sm outline-none focus:border-sky-400 dark:border-slate-600 dark:bg-slate-900"
+            className="mb-1 w-full rounded-md border border-slate-200 px-2.5 py-1.5 text-sm outline-none focus:border-brand-400 dark:border-slate-600 dark:bg-slate-900"
           />
           <ul ref={listRef} className="max-h-48 overflow-y-auto">
             {filtered.length === 0 && <li className="px-2 py-2 text-xs text-slate-400">No match — type e.g. 9:05</li>}
@@ -140,7 +140,7 @@ export default function TimePicker({
                   data-sel={s === value ? "1" : undefined}
                   onMouseDown={(e) => { e.preventDefault(); commit(s); }}
                   className={`w-full rounded-md px-2.5 py-1.5 text-left text-sm ${
-                    s === value ? "bg-sky-600 font-semibold text-white" : "hover:bg-slate-100 dark:hover:bg-slate-700"
+                    s === value ? "bg-brand-600 font-semibold text-white" : "hover:bg-slate-100 dark:hover:bg-slate-700"
                   }`}
                 >
                   {s}

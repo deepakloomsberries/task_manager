@@ -81,7 +81,7 @@ export default function Board({
             onDragLeave={() => setDragOver(null)}
             onDrop={(e) => onDrop(e, col.value)}
             className={`flex min-h-[300px] flex-col rounded-xl border bg-slate-50/60 p-3 transition-colors ${
-              dragOver === col.value ? "border-sky-400 bg-sky-50" : "border-slate-200"
+              dragOver === col.value ? "border-brand-400 bg-brand-50" : "border-slate-200"
             }`}
           >
             <div className="mb-3 flex items-center justify-between px-1">
@@ -121,7 +121,7 @@ export default function Board({
                     // different `back` (or none) would silently serve the wrong
                     // "Back to tasks" link, so always fetch fresh.
                     prefetch={false}
-                    className="block text-sm font-medium text-slate-800 hover:text-sky-700"
+                    className="block text-sm font-medium text-slate-800 hover:text-brand-700"
                   >
                     {t.title}
                   </Link>
@@ -163,14 +163,14 @@ export default function Board({
                             title={`View ${t.assigneeName ?? "assignee"}'s profile`}
                             onClick={(e) => e.stopPropagation()}
                             draggable={false}
-                            className={`flex h-5 w-5 items-center justify-center rounded-full text-[9px] font-semibold text-white ${t.assigneeColor ?? "bg-sky-600"}`}
+                            className={`flex h-5 w-5 items-center justify-center rounded-full text-[9px] font-semibold text-white ${t.assigneeColor ?? "bg-brand-600"}`}
                           >
                             {t.assigneeInitials}
                           </Link>
                         ) : (
                           <span
                             title={t.assigneeName ?? undefined}
-                            className={`flex h-5 w-5 items-center justify-center rounded-full text-[9px] font-semibold text-white ${t.assigneeColor ?? "bg-sky-600"}`}
+                            className={`flex h-5 w-5 items-center justify-center rounded-full text-[9px] font-semibold text-white ${t.assigneeColor ?? "bg-brand-600"}`}
                           >
                             {t.assigneeInitials}
                           </span>

@@ -258,7 +258,7 @@ export default async function UsersPage(
                     <>
                       <td className="td font-medium">
                         <span className="flex items-center gap-1.5">
-                          <Link href={`/people/${u.id}`} className="hover:text-sky-600 hover:underline">
+                          <Link href={`/people/${u.id}`} className="hover:text-brand-600 hover:underline">
                             {u.name}
                           </Link>
                           {u.totpEnabled && (
@@ -297,7 +297,7 @@ export default async function UsersPage(
                       </td>
                       <td className="td text-right">
                         <div className="flex justify-end gap-3 text-xs">
-                          <Link href={`/users?edit=${u.id}`} className="text-sky-600 hover:underline">
+                          <Link href={`/users?edit=${u.id}`} className="text-brand-600 hover:underline">
                             Edit
                           </Link>
                           {u.id !== admin.id && (

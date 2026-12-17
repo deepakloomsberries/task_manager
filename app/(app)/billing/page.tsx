@@ -80,7 +80,7 @@ export default async function BillingPage(
             </div>
             <div className="flex justify-between border-t border-slate-100 pt-1.5 text-base dark:border-slate-700">
               <dt className="font-semibold">Projected total</dt>
-              <dd className="font-bold text-sky-700 dark:text-sky-400">{fmtMoney(projectedTotal, setting.currency)}</dd>
+              <dd className="font-bold text-brand-700 dark:text-brand-400">{fmtMoney(projectedTotal, setting.currency)}</dd>
             </div>
           </dl>
           <form action={generateBillingSnapshot}>

@@ -118,7 +118,7 @@ export function LiveWorkingCard({
             {showTask ? (
               <RunningTimerBadge taskId={t.taskId} title={t.taskTitle} startedAt={t.startedAt} estimateHours={t.estimateHours} />
             ) : (
-              <LiveElapsed startedAt={t.startedAt} className="text-sm text-sky-600" />
+              <LiveElapsed startedAt={t.startedAt} className="text-sm text-brand-600" />
             )}
           </div>
         ))}

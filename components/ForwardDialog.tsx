@@ -65,7 +65,7 @@ export default function ForwardDialog({
   const row = "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-left hover:bg-slate-50 dark:hover:bg-slate-700/50";
   const box = (on: boolean) =>
     `flex h-5 w-5 shrink-0 items-center justify-center rounded-md border text-xs ${
-      on ? "border-sky-600 bg-sky-600 text-white" : "border-slate-300 dark:border-slate-500"
+      on ? "border-brand-600 bg-brand-600 text-white" : "border-slate-300 dark:border-slate-500"
     }`;
 
   return (
@@ -84,7 +84,7 @@ export default function ForwardDialog({
           </button>
         </div>
         <div className="border-b border-slate-200 px-5 py-3 dark:border-slate-700">
-          <div className="mb-2 truncate rounded-lg border-l-4 border-sky-400 bg-slate-50 px-3 py-1.5 text-xs text-slate-600 dark:bg-slate-900 dark:text-slate-300">
+          <div className="mb-2 truncate rounded-lg border-l-4 border-brand-400 bg-slate-50 px-3 py-1.5 text-xs text-slate-600 dark:bg-slate-900 dark:text-slate-300">
             ↪ {preview}
           </div>
           <input autoFocus value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search people or groups…" className="input" />

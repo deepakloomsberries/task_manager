@@ -261,7 +261,7 @@ export default async function ProjectDetailPage(
             <span>{pct}%</span>
           </div>
           <div className="h-2 overflow-hidden rounded-full bg-slate-100">
-            <div className="h-full rounded-full bg-sky-500" style={{ width: `${pct}%` }} />
+            <div className="h-full rounded-full bg-brand-500" style={{ width: `${pct}%` }} />
           </div>
         </div>
 
@@ -328,12 +328,12 @@ export default async function ProjectDetailPage(
             {canManage ? (
               <Link
                 href={showAddTask ? `/projects/${project.id}` : `/projects/${project.id}?addTask=1`}
-                className="text-sm text-sky-600 hover:underline"
+                className="text-sm text-brand-600 hover:underline"
               >
                 {showAddTask ? "Close" : "+ Add task"}
               </Link>
             ) : (
-              <Link href="/tasks?new=1" className="text-sm text-sky-600 hover:underline">
+              <Link href="/tasks?new=1" className="text-sm text-brand-600 hover:underline">
                 + Add task
               </Link>
             )}
@@ -525,7 +525,7 @@ export default async function ProjectDetailPage(
                       <td className="td">
                         <Link
                           href={`/people/${r.user.id}`}
-                          className="flex items-center gap-2 hover:text-sky-700"
+                          className="flex items-center gap-2 hover:text-brand-700"
                           title="View profile"
                         >
                           <UserAvatar user={r.user} size={28} presence={r.user} />
@@ -544,7 +544,7 @@ export default async function ProjectDetailPage(
                                   ? "text-green-700"
                                   : s.value === "REVIEW"
                                     ? "text-amber-700"
-                                    : "text-slate-700 hover:text-sky-700"
+                                    : "text-slate-700 hover:text-brand-700"
                               }`}
                             >
                               {r.counts[s.value]}
@@ -559,7 +559,7 @@ export default async function ProjectDetailPage(
                           <Link
                             href={`/tasks?project=${project.id}&assignee=${r.user.id}`}
                             title={`View all of ${r.user.name}'s tasks in this project`}
-                            className="hover:text-sky-700 hover:underline"
+                            className="hover:text-brand-700 hover:underline"
                           >
                             {r.total}
                           </Link>
@@ -616,7 +616,7 @@ export default async function ProjectDetailPage(
                       </span>
                     </div>
                     <div className="h-1.5 overflow-hidden rounded-full bg-slate-100">
-                      <div className="h-full rounded-full bg-sky-500" style={{ width: `${pct}%` }} />
+                      <div className="h-full rounded-full bg-brand-500" style={{ width: `${pct}%` }} />
                     </div>
                   </div>
                 </div>

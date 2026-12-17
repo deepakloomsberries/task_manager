@@ -57,7 +57,7 @@ export function buildCalendar(name: string, events: IcsEvent[], now: Date = new 
   const lines = [
     "BEGIN:VCALENDAR",
     "VERSION:2.0",
-    "PRODID:-//Looms & Berries//Tasks//EN",
+    "PRODID:-//Donetella//Tasks//EN",
     "CALSCALE:GREGORIAN",
     "METHOD:PUBLISH",
     `X-WR-CALNAME:${escapeText(name)}`,

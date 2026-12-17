@@ -682,7 +682,7 @@ export const CATEGORIES: Category[] = [
           "⭐ Star files you use often (Starred tab); Recent shows what you opened lately.",
           "Delete moves a file to 🗑 Bin for 30 days — restore it from there. Empty bin deletes for good.",
           "⋯ → Versions: upload a new version of a price list — links you already sent now give the new file; older versions can be restored.",
-          "Share: add people, pick 🔒 Restricted / 🏢 Looms & Berries / 🌐 Anyone with the link. Public links can expire, need a password, count downloads, and be reset or switched off.",
+          "Share: add people, pick 🔒 Restricted / 🏢 Donetella / 🌐 Anyone with the link. Public links can expire, need a password, count downloads, and be reset or switched off.",
           "In Share, managers can put a file into a client's portal (they see it under Files). “Send the link” emails it, opens WhatsApp, or shows a QR code.",
           "Select several files → 🔗 Share as one link: one download page with Download all (.zip), with optional expiry and password.",
           "Admins: 📊 Storage shows space used per person and type, disk space left, and every public link — with a switch to turn them all off.",

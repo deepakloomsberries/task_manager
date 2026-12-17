@@ -173,13 +173,13 @@ export default async function TasksPage(
           <div className="flex shrink-0 rounded-lg border border-slate-300 p-0.5 text-sm dark:border-slate-600">
             <Link
               href={listHref}
-              className={`rounded-md px-3 py-1 ${!boardView ? "bg-sky-600 text-white" : "text-slate-600 hover:bg-slate-100 dark:text-slate-300"}`}
+              className={`rounded-md px-3 py-1 ${!boardView ? "bg-brand-600 text-white" : "text-slate-600 hover:bg-slate-100 dark:text-slate-300"}`}
             >
               List
             </Link>
             <Link
               href={boardHref}
-              className={`rounded-md px-3 py-1 ${boardView ? "bg-sky-600 text-white" : "text-slate-600 hover:bg-slate-100 dark:text-slate-300"}`}
+              className={`rounded-md px-3 py-1 ${boardView ? "bg-brand-600 text-white" : "text-slate-600 hover:bg-slate-100 dark:text-slate-300"}`}
             >
               Board
             </Link>
@@ -217,7 +217,7 @@ export default async function TasksPage(
           href={`/tasks?view=${viewParam}`}
           className={`rounded-full px-3 py-1 text-xs font-medium ${
             !searchParams.assignee
-              ? "bg-sky-600 text-white"
+              ? "bg-brand-600 text-white"
               : "bg-slate-100 text-slate-600 hover:bg-slate-200"
           }`}
         >
@@ -227,7 +227,7 @@ export default async function TasksPage(
           href={`/tasks?assignee=me&view=${viewParam}`}
           className={`rounded-full px-3 py-1 text-xs font-medium ${
             searchParams.assignee === "me"
-              ? "bg-sky-600 text-white"
+              ? "bg-brand-600 text-white"
               : "bg-slate-100 text-slate-600 hover:bg-slate-200"
           }`}
         >
@@ -237,7 +237,7 @@ export default async function TasksPage(
           href={`/tasks?collaborating=1&view=${viewParam}`}
           className={`rounded-full px-3 py-1 text-xs font-medium ${
             searchParams.collaborating
-              ? "bg-sky-600 text-white"
+              ? "bg-brand-600 text-white"
               : "bg-slate-100 text-slate-600 hover:bg-slate-200"
           }`}
         >
@@ -257,7 +257,7 @@ export default async function TasksPage(
           href={`/tasks?watching=1&view=${viewParam}`}
           className={`rounded-full px-3 py-1 text-xs font-medium ${
             searchParams.watching
-              ? "bg-sky-600 text-white"
+              ? "bg-brand-600 text-white"
               : "bg-slate-100 text-slate-600 hover:bg-slate-200"
           }`}
         >
@@ -271,7 +271,7 @@ export default async function TasksPage(
             <span
               key={v.id}
               className={`group inline-flex items-center gap-1 rounded-full py-1 pl-3 pr-1.5 text-xs font-medium ${
-                active ? "bg-sky-600 text-white" : "bg-slate-100 text-slate-600 hover:bg-slate-200 dark:bg-slate-700 dark:text-slate-300"
+                active ? "bg-brand-600 text-white" : "bg-slate-100 text-slate-600 hover:bg-slate-200 dark:bg-slate-700 dark:text-slate-300"
               }`}
             >
               <Link href={savedViewHref(v.query)} title={`Apply "${v.name}"`}>
@@ -373,7 +373,7 @@ export default async function TasksPage(
               <input name="estimate" className="input" placeholder="e.g. 3h or 1h 30m" />
             </div>
             <label className="flex items-start gap-2 md:col-span-2">
-              <input type="checkbox" name="reviewRequired" className="mt-0.5 h-4 w-4 rounded border-slate-300 text-sky-600 focus:ring-sky-500" />
+              <input type="checkbox" name="reviewRequired" className="mt-0.5 h-4 w-4 rounded border-slate-300 text-brand-600 focus:ring-brand-500" />
               <span className="text-sm">
                 <span className="font-medium">Review required</span>
                 <span className="block text-xs text-slate-500">

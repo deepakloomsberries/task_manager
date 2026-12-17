@@ -150,7 +150,7 @@ export default async function ReportsPage(
   const overNow = overBudget(openWithEstimate, loggedByTask);
   const userName = new Map(allUsers.map((u) => [u.id, u.name]));
   const BAND_STYLE: Record<Band, { label: string; cls: string; bar: string }> = {
-    under: { label: "Faster than estimate", cls: "bg-sky-50 text-sky-700 dark:bg-sky-950/50 dark:text-sky-300", bar: "bg-sky-400" },
+    under: { label: "Faster than estimate", cls: "bg-brand-50 text-brand-700 dark:bg-brand-950/50 dark:text-brand-300", bar: "bg-brand-400" },
     on: { label: "On target", cls: "bg-green-50 text-green-700 dark:bg-green-950/40 dark:text-green-300", bar: "bg-green-500" },
     over: { label: "Took longer", cls: "bg-amber-50 text-amber-800 dark:bg-amber-950/40 dark:text-amber-300", bar: "bg-amber-500" },
   };
@@ -280,7 +280,7 @@ export default async function ReportsPage(
             <div className="mt-0.5 text-xs text-slate-500">On-time completion</div>
           </div>
           <div>
-            <div className="text-2xl font-bold text-sky-600">{avgCycleDays === null ? "—" : `${avgCycleDays.toFixed(1)}d`}</div>
+            <div className="text-2xl font-bold text-brand-600">{avgCycleDays === null ? "—" : `${avgCycleDays.toFixed(1)}d`}</div>
             <div className="mt-0.5 text-xs text-slate-500">Avg cycle time</div>
           </div>
           <div>
@@ -350,11 +350,11 @@ export default async function ReportsPage(
                 <div key={i} className="flex flex-1 flex-col items-center gap-1" title={fmtHours(d.hours)}>
                   <div className="flex h-24 w-full items-end rounded bg-slate-100">
                     <div
-                      className={`w-full rounded ${d.isToday ? "bg-sky-500" : "bg-sky-300"}`}
+                      className={`w-full rounded ${d.isToday ? "bg-brand-500" : "bg-brand-300"}`}
                       style={{ height: `${pct}%` }}
                     />
                   </div>
-                  <span className={`text-[9px] ${d.isToday ? "font-semibold text-sky-600" : "text-slate-400"}`}>
+                  <span className={`text-[9px] ${d.isToday ? "font-semibold text-brand-600" : "text-slate-400"}`}>
                     {d.day.getDate()}
                   </span>
                 </div>
@@ -457,7 +457,7 @@ export default async function ReportsPage(
             <ul className="space-y-2.5">
               {overNow.map((t) => (
                 <li key={t.id} className="flex flex-wrap items-center gap-3">
-                  <Link href={`/tasks/${t.id}`} className="min-w-0 flex-1 truncate text-sm font-medium hover:text-sky-700">
+                  <Link href={`/tasks/${t.id}`} className="min-w-0 flex-1 truncate text-sm font-medium hover:text-brand-700">
                     {t.title}
                     {t.assigneeId ? <span className="ml-2 text-xs font-normal text-slate-400">{userName.get(t.assigneeId)}</span> : null}
                   </Link>
@@ -549,7 +549,7 @@ export default async function ReportsPage(
                 <td className="td">
                   <div className="flex items-center gap-2">
                     <div className="h-1.5 w-24 overflow-hidden rounded-full bg-slate-100">
-                      <div className="h-full rounded-full bg-sky-500" style={{ width: `${r.pct}%` }} />
+                      <div className="h-full rounded-full bg-brand-500" style={{ width: `${r.pct}%` }} />
                     </div>
                     <span className="text-xs text-slate-500">{r.pct}%</span>
                   </div>

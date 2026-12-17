@@ -108,8 +108,8 @@ async function main() {
 
   const html = `
   <div style="font-family:Arial,Helvetica,sans-serif;max-width:600px;margin:0 auto;padding:24px;border:1px solid #e2e8f0;border-radius:12px">
-    <h2 style="margin:0 0 4px;color:#0f172a">Looms &amp; Berries Tasks</h2>
-    <h3 style="margin:12px 0 4px;color:#0369a1">Weekly time summary</h3>
+    <h2 style="margin:0 0 4px;color:#0f172a">Donetella Tasks</h2>
+    <h3 style="margin:12px 0 4px;color:#373435">Weekly time summary</h3>
     <p style="color:#334155;font-size:14px;margin:0 0 12px">
       Week of ${fmtDate(weekStart)} – ${fmtDate(lastDay)} · <b>${fmtHours(totalHours)}</b> logged by
       ${rows.length} of ${activeCount} people.
@@ -126,7 +126,7 @@ async function main() {
       <tbody>${tableRows}</tbody>
     </table>
     <p style="margin:20px 0 0">
-      <a href="${APP_URL}/timesheet/team" style="background:#0284c7;color:#fff;text-decoration:none;padding:10px 18px;border-radius:8px;font-size:14px">Open team time sheet</a>
+      <a href="${APP_URL}/timesheet/team" style="background:#373435;color:#fff;text-decoration:none;padding:10px 18px;border-radius:8px;font-size:14px">Open team time sheet</a>
     </p>
   </div>`;
 
@@ -150,7 +150,7 @@ async function main() {
     }
     try {
       await transporter.sendMail({
-        from: process.env.SMTP_FROM ?? `"Looms & Berries Tasks" <${process.env.SMTP_USER}>`,
+        from: process.env.SMTP_FROM ?? `"Donetella Tasks" <${process.env.SMTP_USER}>`,
         to: m.email,
         subject,
         html,

@@ -270,7 +270,7 @@ export default async function RecurringPage(
           <Link
             href={href({ assignee: null })}
             className={`rounded-full px-3 py-1 text-xs font-medium ${
-              !selectedAssignee ? "bg-sky-600 text-white" : "bg-slate-100 text-slate-600 hover:bg-slate-200 dark:bg-slate-700 dark:text-slate-200"
+              !selectedAssignee ? "bg-brand-600 text-white" : "bg-slate-100 text-slate-600 hover:bg-slate-200 dark:bg-slate-700 dark:text-slate-200"
             }`}
           >
             Everyone
@@ -280,7 +280,7 @@ export default async function RecurringPage(
               key={u.id}
               href={href({ assignee: u.id })}
               className={`rounded-full px-3 py-1 text-xs font-medium ${
-                selectedAssignee === u.id ? "bg-sky-600 text-white" : "bg-slate-100 text-slate-600 hover:bg-slate-200 dark:bg-slate-700 dark:text-slate-200"
+                selectedAssignee === u.id ? "bg-brand-600 text-white" : "bg-slate-100 text-slate-600 hover:bg-slate-200 dark:bg-slate-700 dark:text-slate-200"
               }`}
             >
               {u.name}
@@ -295,7 +295,7 @@ export default async function RecurringPage(
             {visibleList.length} {q ? "matching" : "recurring"} jobs
           </span>
           {isCurrentMonth && (
-            <span className="rounded-full bg-sky-100 px-3 py-1 font-medium text-sky-700">
+            <span className="rounded-full bg-brand-100 px-3 py-1 font-medium text-brand-700">
               {todayDone} / {todayTotal} done today
             </span>
           )}
@@ -379,7 +379,7 @@ export default async function RecurringPage(
                     key={m.key}
                     className={`sticky top-0 z-20 w-8 border-b px-0 py-1.5 text-center font-medium ${
                       m.isToday
-                        ? "border-sky-300 bg-sky-100 dark:bg-sky-900/50"
+                        ? "border-brand-300 bg-brand-100 dark:bg-brand-900/50"
                         : m.isSun
                           ? "border-slate-200 bg-rose-50 dark:border-slate-700 dark:bg-rose-950/30"
                           : m.isSat
@@ -388,8 +388,8 @@ export default async function RecurringPage(
                     }`}
                     title={m.d.toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "short" })}
                   >
-                    <div className={`text-[9px] uppercase ${m.isSun ? "text-rose-400" : m.isToday ? "text-sky-600" : "text-slate-300"}`}>{m.letter}</div>
-                    <div className={`text-[11px] ${m.isToday ? "font-bold text-sky-700 dark:text-sky-300" : m.isSun ? "text-rose-500" : "text-slate-500"}`}>{m.d.getDate()}</div>
+                    <div className={`text-[9px] uppercase ${m.isSun ? "text-rose-400" : m.isToday ? "text-brand-600" : "text-slate-300"}`}>{m.letter}</div>
+                    <div className={`text-[11px] ${m.isToday ? "font-bold text-brand-700 dark:text-brand-300" : m.isSun ? "text-rose-500" : "text-slate-500"}`}>{m.d.getDate()}</div>
                   </th>
                 ))}
                 <th className="sticky top-0 z-20 border-b border-slate-200 bg-white px-4 py-2 text-center text-xs font-semibold uppercase tracking-wide text-slate-500 dark:border-slate-700 dark:bg-slate-800">
@@ -408,7 +408,7 @@ export default async function RecurringPage(
                 const rowBg = zebra ? "bg-slate-50/60 dark:bg-slate-800/40" : "bg-white dark:bg-slate-800";
                 return (
                   <tr key={s.seriesId} className="group">
-                    <td className={`sticky left-0 z-10 w-80 min-w-[16rem] max-w-[24rem] border-b border-slate-100 px-4 py-2.5 dark:border-slate-700 ${rowBg} group-hover:bg-sky-50 dark:group-hover:bg-slate-700/60`}>
+                    <td className={`sticky left-0 z-10 w-80 min-w-[16rem] max-w-[24rem] border-b border-slate-100 px-4 py-2.5 dark:border-slate-700 ${rowBg} group-hover:bg-brand-50 dark:group-hover:bg-slate-700/60`}>
                       {s.retired ? (
                         // Deleted by hand and nothing has replaced it — the last
                         // occurrence isn't live, so there's nowhere to link.
@@ -421,7 +421,7 @@ export default async function RecurringPage(
                           <span className="line-clamp-2">{s.title}</span>
                         </div>
                       ) : (
-                        <Link href={`/tasks/${s.openId}`} className="block font-medium leading-snug hover:text-sky-600 hover:underline" title={s.title}>
+                        <Link href={`/tasks/${s.openId}`} className="block font-medium leading-snug hover:text-brand-600 hover:underline" title={s.title}>
                           <span className="line-clamp-2">{s.title}</span>
                         </Link>
                       )}
@@ -437,7 +437,7 @@ export default async function RecurringPage(
                     {dayMeta.map((m) => {
                       const cell = s.cells.get(m.key);
                       const tint = m.isToday
-                        ? "bg-sky-50/70 dark:bg-sky-900/20"
+                        ? "bg-brand-50/70 dark:bg-brand-900/20"
                         : m.isSun
                           ? "bg-rose-50/50 dark:bg-rose-950/20"
                           : m.isSat
@@ -479,7 +479,7 @@ export default async function RecurringPage(
                         </td>
                       );
                     })}
-                    <td className={`whitespace-nowrap border-b border-slate-100 px-4 py-2.5 dark:border-slate-700 ${rowBg} group-hover:bg-sky-50 dark:group-hover:bg-slate-700/60`}>
+                    <td className={`whitespace-nowrap border-b border-slate-100 px-4 py-2.5 dark:border-slate-700 ${rowBg} group-hover:bg-brand-50 dark:group-hover:bg-slate-700/60`}>
                       <div className="flex items-center gap-2">
                         <div className="h-1.5 w-16 overflow-hidden rounded-full bg-rose-200 dark:bg-rose-900/50">
                           <div className="h-full rounded-full bg-green-500" style={{ width: `${pct ?? 0}%` }} />
@@ -502,7 +502,7 @@ export default async function RecurringPage(
                         })()}
                       </div>
                     </td>
-                    <td className={`whitespace-nowrap border-b border-slate-100 px-4 py-2.5 text-right text-xs text-slate-500 dark:border-slate-700 ${rowBg} group-hover:bg-sky-50 dark:group-hover:bg-slate-700/60`}>
+                    <td className={`whitespace-nowrap border-b border-slate-100 px-4 py-2.5 text-right text-xs text-slate-500 dark:border-slate-700 ${rowBg} group-hover:bg-brand-50 dark:group-hover:bg-slate-700/60`}>
                       {s.lastDone ? s.lastDone.toLocaleDateString("en-GB", { day: "2-digit", month: "short" }) : "—"}
                     </td>
                   </tr>
@@ -520,7 +520,7 @@ export default async function RecurringPage(
                   const h = sched ? Math.max(3, Math.round((sched / dayPeak) * 26)) : 0;
                   const dh = sched ? Math.round((done / sched) * h) : 0;
                   return (
-                    <td key={m.key} className={`border-t border-slate-200 px-0.5 py-1 align-bottom dark:border-slate-700 ${m.isToday ? "bg-sky-50/70 dark:bg-sky-900/20" : m.isSun ? "bg-rose-50/50 dark:bg-rose-950/20" : ""}`} title={sched ? `${done}/${sched} done` : "no jobs"}>
+                    <td key={m.key} className={`border-t border-slate-200 px-0.5 py-1 align-bottom dark:border-slate-700 ${m.isToday ? "bg-brand-50/70 dark:bg-brand-900/20" : m.isSun ? "bg-rose-50/50 dark:bg-rose-950/20" : ""}`} title={sched ? `${done}/${sched} done` : "no jobs"}>
                       <div className="mx-auto flex h-[26px] w-4 items-end overflow-hidden rounded bg-slate-200 dark:bg-slate-600">
                         <div className="w-full rounded bg-green-500" style={{ height: `${dh}px` }} />
                       </div>

@@ -11,8 +11,8 @@ type Done = { created: number; updated: number; skipped: number; failed: number;
 const STYLE: Record<RowStatus, string> = {
   create: "bg-green-100 text-green-700",
   created: "bg-green-100 text-green-700",
-  update: "bg-sky-100 text-sky-700",
-  updated: "bg-sky-100 text-sky-700",
+  update: "bg-brand-100 text-brand-700",
+  updated: "bg-brand-100 text-brand-700",
   skip: "bg-slate-100 text-slate-600",
   error: "bg-red-100 text-red-700",
 };
@@ -144,7 +144,7 @@ export default function BulkTaskImport() {
         <div className="mt-4 space-y-3">
           <div className="flex flex-wrap items-center gap-2 text-sm">
             <span className="rounded-full bg-green-100 px-3 py-1 font-medium text-green-700">{preview.willCreate} to create</span>
-            <span className="rounded-full bg-sky-100 px-3 py-1 font-medium text-sky-700">{preview.willUpdate} to update</span>
+            <span className="rounded-full bg-brand-100 px-3 py-1 font-medium text-brand-700">{preview.willUpdate} to update</span>
             {preview.willSkip > 0 && (
               <span className="rounded-full bg-slate-100 px-3 py-1 font-medium text-slate-600">{preview.willSkip} skipped (already open)</span>
             )}
@@ -161,7 +161,7 @@ export default function BulkTaskImport() {
         <div className="mt-4 space-y-3">
           <div className="flex flex-wrap gap-2 text-sm">
             <span className="rounded-full bg-green-100 px-3 py-1 font-medium text-green-700">{done.created} created</span>
-            <span className="rounded-full bg-sky-100 px-3 py-1 font-medium text-sky-700">{done.updated} updated</span>
+            <span className="rounded-full bg-brand-100 px-3 py-1 font-medium text-brand-700">{done.updated} updated</span>
             {done.skipped > 0 && (
               <span className="rounded-full bg-slate-100 px-3 py-1 font-medium text-slate-600">{done.skipped} skipped (already open)</span>
             )}

@@ -190,23 +190,23 @@ export default async function AdminDashboard({ user }: { user: AdminUser }) {
     <div className="space-y-6">
       <ReviewTasksBanner />
       {/* Hero */}
-      <div className="relative overflow-hidden rounded-2xl bg-gradient-to-br from-slate-800 to-sky-800 p-6 text-white shadow-sm sm:p-8">
+      <div className="relative overflow-hidden rounded-2xl bg-gradient-to-br from-slate-800 to-brand-800 p-6 text-white shadow-sm sm:p-8">
         <div className="flex flex-wrap items-start justify-between gap-4">
           <div>
-            <p className="flex items-center gap-2 text-sm font-medium text-sky-100">
+            <p className="flex items-center gap-2 text-sm font-medium text-brand-100">
               <span>{zonedDateLine(now, tz)}</span>
-              <span className="text-sky-200/70">·</span>
+              <span className="text-brand-200/70">·</span>
               <LiveClock tz={tz} className="tabular-nums" />
               <span className="ml-1 rounded-full bg-white/15 px-2 py-0.5 text-[11px] font-semibold">Admin</span>
             </p>
             <h1 className="mt-1 text-2xl font-bold sm:text-3xl">{greeting(zonedHour(now, tz))}, {first}</h1>
-            <p className="mt-1 text-sky-50/90">{summary}</p>
+            <p className="mt-1 text-brand-50/90">{summary}</p>
           </div>
           <div className="flex gap-2">
             <Link href="/reports" className="rounded-lg bg-white/15 px-4 py-2 text-sm font-semibold text-white hover:bg-white/25">
               Reports
             </Link>
-            <Link href="/tasks?new=1" className="rounded-lg bg-white/95 px-4 py-2 text-sm font-semibold text-sky-800 shadow-sm hover:bg-white">
+            <Link href="/tasks?new=1" className="rounded-lg bg-white/95 px-4 py-2 text-sm font-semibold text-brand-800 shadow-sm hover:bg-white">
               + New task
             </Link>
           </div>
@@ -215,7 +215,7 @@ export default async function AdminDashboard({ user }: { user: AdminUser }) {
           {chips.map((c) => (
             <Link key={c.label} href={c.href} className="rounded-xl bg-white/10 px-4 py-3 backdrop-blur-sm transition hover:bg-white/20">
               <div className="text-2xl font-bold">{c.value}</div>
-              <div className="text-xs text-sky-50/90">{c.label}</div>
+              <div className="text-xs text-brand-50/90">{c.label}</div>
             </Link>
           ))}
         </div>
@@ -239,7 +239,7 @@ export default async function AdminDashboard({ user }: { user: AdminUser }) {
                   <Link key={a.label} href={a.href} className="flex items-center gap-3 px-5 py-3 hover:bg-slate-50">
                     <span className="text-lg">{a.icon}</span>
                     <span className="flex-1 text-sm">{a.label}</span>
-                    <span className={`rounded-full px-2.5 py-0.5 text-sm font-semibold ${a.danger ? "bg-red-100 text-red-700" : "bg-sky-100 text-sky-700"}`}>
+                    <span className={`rounded-full px-2.5 py-0.5 text-sm font-semibold ${a.danger ? "bg-red-100 text-red-700" : "bg-brand-100 text-brand-700"}`}>
                       {a.value}
                     </span>
                     <span className="text-slate-300">›</span>
@@ -256,7 +256,7 @@ export default async function AdminDashboard({ user }: { user: AdminUser }) {
           <div className="card">
             <div className="flex items-center justify-between border-b border-slate-200 px-5 py-4">
               <h2 className="font-semibold">Project health</h2>
-              <Link href="/projects" className="text-sm text-sky-600 hover:underline">All projects</Link>
+              <Link href="/projects" className="text-sm text-brand-600 hover:underline">All projects</Link>
             </div>
             <div className="divide-y divide-slate-100">
               {projRows.length === 0 && <p className="px-5 py-8 text-center text-sm text-slate-400">No active projects.</p>}
@@ -269,7 +269,7 @@ export default async function AdminDashboard({ user }: { user: AdminUser }) {
                     </div>
                     <div className="flex items-center gap-2">
                       <div className="h-1.5 w-28 overflow-hidden rounded-full bg-slate-100">
-                        <div className="h-full rounded-full bg-sky-500" style={{ width: `${r.pct}%` }} />
+                        <div className="h-full rounded-full bg-brand-500" style={{ width: `${r.pct}%` }} />
                       </div>
                       <span className="w-9 text-right text-xs text-slate-500">{r.pct}%</span>
                     </div>
@@ -293,7 +293,7 @@ export default async function AdminDashboard({ user }: { user: AdminUser }) {
                     <span>
                       <b>{a.actor.name.split(" ")[0]}</b> {activityPhrase(a)}{" "}
                       {a.task && !a.task.deletedAt ? (
-                        <Link href={`/tasks/${a.task.id}`} className="text-sky-600 hover:underline">{a.task.title}</Link>
+                        <Link href={`/tasks/${a.task.id}`} className="text-brand-600 hover:underline">{a.task.title}</Link>
                       ) : (
                         <span className="text-slate-400">a task</span>
                       )}
@@ -313,7 +313,7 @@ export default async function AdminDashboard({ user }: { user: AdminUser }) {
           <div className="card p-5">
             <div className="flex items-baseline justify-between">
               <h2 className="text-xs font-semibold uppercase tracking-wide text-slate-400">This week · team</h2>
-              <Link href="/timesheet/team" className="text-xs text-sky-600 hover:underline">Timesheets</Link>
+              <Link href="/timesheet/team" className="text-xs text-brand-600 hover:underline">Timesheets</Link>
             </div>
             <div className="mt-2 flex items-end gap-2">
               <span className="text-3xl font-bold">{fmtHours(teamHours)}</span>
@@ -323,15 +323,15 @@ export default async function AdminDashboard({ user }: { user: AdminUser }) {
               {perDay.map((d, i) => (
                 <div key={i} className="flex flex-1 flex-col items-center gap-1">
                   <div className="flex h-12 w-full items-end rounded bg-slate-100">
-                    <div className={`w-full rounded ${d.isToday ? "bg-sky-500" : "bg-sky-300"}`} style={{ height: `${d.hours > 0 ? Math.max(8, Math.round((d.hours / peak) * 100)) : 0}%` }} title={fmtHours(d.hours)} />
+                    <div className={`w-full rounded ${d.isToday ? "bg-brand-500" : "bg-brand-300"}`} style={{ height: `${d.hours > 0 ? Math.max(8, Math.round((d.hours / peak) * 100)) : 0}%` }} title={fmtHours(d.hours)} />
                   </div>
-                  <span className={`text-[9px] ${d.isToday ? "font-semibold text-sky-600" : "text-slate-400"}`}>{DAY_LABELS[i]}</span>
+                  <span className={`text-[9px] ${d.isToday ? "font-semibold text-brand-600" : "text-slate-400"}`}>{DAY_LABELS[i]}</span>
                 </div>
               ))}
             </div>
             <div className="mt-3 flex justify-between border-t border-slate-100 pt-3 text-sm">
               <span className="text-slate-500">Done <b className="text-green-600">{teamDoneThisWeek}</b></span>
-              <span className="text-slate-500">Open <b className="text-sky-600">{teamOpen}</b></span>
+              <span className="text-slate-500">Open <b className="text-brand-600">{teamOpen}</b></span>
               <span className="text-slate-500">Due today <b>{teamDueToday}</b></span>
             </div>
           </div>
@@ -340,7 +340,7 @@ export default async function AdminDashboard({ user }: { user: AdminUser }) {
           <div className="card">
             <div className="flex items-center justify-between border-b border-slate-200 px-5 py-4">
               <h2 className="font-semibold">People to watch</h2>
-              <Link href="/workload" className="text-sm text-sky-600 hover:underline">Workload</Link>
+              <Link href="/workload" className="text-sm text-brand-600 hover:underline">Workload</Link>
             </div>
             <div className="divide-y divide-slate-100">
               {watch.length === 0 && <p className="px-5 py-6 text-center text-sm text-slate-400">No one has overdue work. 👏</p>}
@@ -368,7 +368,7 @@ export default async function AdminDashboard({ user }: { user: AdminUser }) {
                 Active now
                 <span className="text-sm font-normal text-slate-400">({onlineUsers.length})</span>
               </h2>
-              <Link href="/messages" className="text-sm text-sky-600 hover:underline">Message</Link>
+              <Link href="/messages" className="text-sm text-brand-600 hover:underline">Message</Link>
             </div>
             <div className="p-4">
               {onlineUsers.length === 0 ? (

@@ -88,7 +88,7 @@ export default async function InboxPage(props: { searchParams: Promise<{ filter?
     <Link
       href={href}
       className={`rounded-full px-3 py-1 text-sm font-medium ${
-        activeTab ? "bg-sky-600 text-white" : "bg-slate-100 text-slate-600 hover:bg-slate-200 dark:bg-slate-700 dark:text-slate-300"
+        activeTab ? "bg-brand-600 text-white" : "bg-slate-100 text-slate-600 hover:bg-slate-200 dark:bg-slate-700 dark:text-slate-300"
       }`}
     >
       {label}
@@ -138,20 +138,20 @@ export default async function InboxPage(props: { searchParams: Promise<{ filter?
             <div className="flex items-center gap-2 border-b border-slate-200 px-4 py-2.5 dark:border-slate-700">
               <span className="w-5 text-center text-slate-400">{g.icon}</span>
               {g.href ? (
-                <Link href={g.href} className="flex-1 truncate text-sm font-semibold hover:text-sky-700">
+                <Link href={g.href} className="flex-1 truncate text-sm font-semibold hover:text-brand-700">
                   {g.title}
                 </Link>
               ) : (
                 <span className="flex-1 truncate text-sm font-semibold">{g.title}</span>
               )}
               {g.unread > 0 && (
-                <span className="rounded-full bg-sky-600 px-2 py-0.5 text-[10px] font-bold text-white">{g.unread}</span>
+                <span className="rounded-full bg-brand-600 px-2 py-0.5 text-[10px] font-bold text-white">{g.unread}</span>
               )}
               {g.unread > 0 && (
                 <form action={markThreadRead}>
                   <input type="hidden" name="link" value={g.href ?? ""} />
                   <input type="hidden" name="back" value={backHref} />
-                  <button type="submit" className="text-xs text-slate-400 hover:text-sky-600" title="Mark thread read">
+                  <button type="submit" className="text-xs text-slate-400 hover:text-brand-600" title="Mark thread read">
                     ✓
                   </button>
                 </form>
@@ -159,8 +159,8 @@ export default async function InboxPage(props: { searchParams: Promise<{ filter?
             </div>
             <div className="divide-y divide-slate-100">
               {g.items.map((n) => (
-                <div key={n.id} className={`flex items-start gap-3 px-4 py-3 hover:bg-slate-50 ${n.read ? "" : "bg-sky-50/40 dark:bg-sky-950/20"}`}>
-                  <span className={`mt-1.5 h-2 w-2 shrink-0 rounded-full ${n.read ? "bg-transparent" : "bg-sky-500"}`} />
+                <div key={n.id} className={`flex items-start gap-3 px-4 py-3 hover:bg-slate-50 ${n.read ? "" : "bg-brand-50/40 dark:bg-brand-950/20"}`}>
+                  <span className={`mt-1.5 h-2 w-2 shrink-0 rounded-full ${n.read ? "bg-transparent" : "bg-brand-500"}`} />
                   <div className="min-w-0 flex-1">
                     {n.link ? (
                       <Link href={n.link} className={`text-sm hover:underline ${n.read ? "text-slate-500" : "font-medium text-slate-800 dark:text-slate-100"}`}>
@@ -174,7 +174,7 @@ export default async function InboxPage(props: { searchParams: Promise<{ filter?
                   <form action={toggleNotificationRead}>
                     <input type="hidden" name="id" value={n.id} />
                     <input type="hidden" name="back" value={backHref} />
-                    <button type="submit" className="shrink-0 rounded-md px-2 py-1 text-xs font-medium text-sky-600 hover:bg-sky-50 dark:hover:bg-sky-950/40">
+                    <button type="submit" className="shrink-0 rounded-md px-2 py-1 text-xs font-medium text-brand-600 hover:bg-brand-50 dark:hover:bg-brand-950/40">
                       {n.read ? "Unread" : "Read"}
                     </button>
                   </form>

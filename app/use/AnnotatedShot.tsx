@@ -272,7 +272,7 @@ export default function AnnotatedShot({
                 onClick={startTour}
                 aria-label="Step by step"
                 title="Walk me through it, one step at a time"
-                className="rounded-md bg-sky-600/90 px-1.5 py-0.5 text-xs font-semibold text-white shadow backdrop-blur transition hover:bg-sky-700 sm:px-2 sm:py-1"
+                className="rounded-md bg-brand-600/90 px-1.5 py-0.5 text-xs font-semibold text-white shadow backdrop-blur transition hover:bg-brand-700 sm:px-2 sm:py-1"
               >
                 ▶<span className="hidden sm:inline"> Step by step</span>
               </button>
@@ -290,7 +290,7 @@ export default function AnnotatedShot({
 
         {tour && step && (
           <div
-            className="mt-3 rounded-xl border border-sky-200 bg-sky-50 p-3 dark:border-sky-900 dark:bg-sky-950/40 sm:p-4"
+            className="mt-3 rounded-xl border border-brand-200 bg-brand-50 p-3 dark:border-brand-900 dark:bg-brand-950/40 sm:p-4"
             role="region"
             aria-live="polite"
             aria-label="Step by step"
@@ -300,7 +300,7 @@ export default function AnnotatedShot({
                 {step.n}
               </span>
               <div className="min-w-0 flex-1">
-                <div className="text-xs font-medium text-sky-700 dark:text-sky-300">
+                <div className="text-xs font-medium text-brand-700 dark:text-brand-300">
                   Step {step.n} of {total}
                 </div>
                 <div className="font-semibold">{step.title}</div>
@@ -310,7 +310,7 @@ export default function AnnotatedShot({
             <div className="mt-3 flex items-center justify-between gap-2">
               <div className="flex gap-1" aria-hidden>
                 {placed.map((p) => (
-                  <span key={p.n} className={`h-1.5 w-5 rounded-full ${p.n <= step.n ? "bg-sky-500" : "bg-sky-200 dark:bg-sky-900"}`} />
+                  <span key={p.n} className={`h-1.5 w-5 rounded-full ${p.n <= step.n ? "bg-brand-500" : "bg-brand-200 dark:bg-brand-900"}`} />
                 ))}
               </div>
               <div className="flex gap-2">

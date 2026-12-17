@@ -109,7 +109,7 @@ async function main() {
         (s) => `
         <tr>
           <td style="padding:10px 8px;border-bottom:1px solid #f1f5f9">
-            <a href="${APP_URL}/messages/${s.senderId}" style="color:#0369a1;text-decoration:none;font-weight:600">${esc(s.name)}</a>
+            <a href="${APP_URL}/messages/${s.senderId}" style="color:#373435;text-decoration:none;font-weight:600">${esc(s.name)}</a>
             ${s.count > 1 ? `<span style="color:#94a3b8;font-weight:400"> · ${s.count} messages</span>` : ""}
             <div style="color:#64748b;font-size:13px;margin-top:2px">${esc(preview(s.latestBody))}</div>
           </td>
@@ -124,14 +124,14 @@ async function main() {
 
     const html = `
     <div style="font-family:Arial,Helvetica,sans-serif;max-width:560px;margin:0 auto;padding:24px;border:1px solid #e2e8f0;border-radius:12px">
-      <h2 style="margin:0 0 4px;color:#0f172a">Looms &amp; Berries Tasks</h2>
-      <h3 style="margin:12px 0 8px;color:#0369a1">You have unread messages</h3>
+      <h2 style="margin:0 0 4px;color:#0f172a">Donetella Tasks</h2>
+      <h3 style="margin:12px 0 8px;color:#373435">You have unread messages</h3>
       <p style="color:#334155;font-size:14px;margin:0 0 12px">
         Hi ${esc(r.name)}, you haven't opened ${totalUnread > 1 ? "these yet" : "this yet"}:
       </p>
       <table style="width:100%;border-collapse:collapse;font-size:14px">${rows}</table>
       <p style="margin:20px 0 0">
-        <a href="${APP_URL}/messages" style="background:#0284c7;color:#fff;text-decoration:none;padding:10px 18px;border-radius:8px;font-size:14px">Open Messages</a>
+        <a href="${APP_URL}/messages" style="background:#373435;color:#fff;text-decoration:none;padding:10px 18px;border-radius:8px;font-size:14px">Open Messages</a>
       </p>
     </div>`;
 
@@ -141,7 +141,7 @@ async function main() {
     }
     try {
       await transporter.sendMail({
-        from: process.env.SMTP_FROM ?? `"Looms & Berries Tasks" <${process.env.SMTP_USER}>`,
+        from: process.env.SMTP_FROM ?? `"Donetella Tasks" <${process.env.SMTP_USER}>`,
         to: r.email,
         subject,
         html,

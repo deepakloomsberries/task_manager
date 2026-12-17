@@ -68,7 +68,7 @@ export default function MultiSelect({
           <span className="text-slate-400">{placeholder}</span>
         ) : (
           selected.map((v) => (
-            <span key={v} className="flex items-center gap-1 rounded-full bg-sky-100 px-2 py-0.5 text-xs text-sky-700">
+            <span key={v} className="flex items-center gap-1 rounded-full bg-brand-100 px-2 py-0.5 text-xs text-brand-700">
               {byValue.get(v)?.label ?? v}
               <span
                 role="button"
@@ -77,7 +77,7 @@ export default function MultiSelect({
                   e.stopPropagation();
                   toggle(v);
                 }}
-                className="text-sky-500 hover:text-red-600"
+                className="text-brand-500 hover:text-red-600"
               >
                 ✕
               </span>
@@ -95,7 +95,7 @@ export default function MultiSelect({
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               placeholder={searchPlaceholder}
-              className="w-full rounded-md border border-slate-200 px-2.5 py-1.5 text-sm outline-none focus:border-sky-400"
+              className="w-full rounded-md border border-slate-200 px-2.5 py-1.5 text-sm outline-none focus:border-brand-400"
             />
           </div>
           <ul className="max-h-56 overflow-y-auto py-1">
@@ -110,9 +110,9 @@ export default function MultiSelect({
                       e.preventDefault();
                       toggle(o.value);
                     }}
-                    className={`flex w-full items-center gap-2 px-3 py-1.5 text-left text-sm ${on ? "bg-sky-50" : "hover:bg-slate-50"}`}
+                    className={`flex w-full items-center gap-2 px-3 py-1.5 text-left text-sm ${on ? "bg-brand-50" : "hover:bg-slate-50"}`}
                   >
-                    <span className={`flex h-4 w-4 shrink-0 items-center justify-center rounded border ${on ? "border-sky-600 bg-sky-600 text-white" : "border-slate-300"}`}>
+                    <span className={`flex h-4 w-4 shrink-0 items-center justify-center rounded border ${on ? "border-brand-600 bg-brand-600 text-white" : "border-slate-300"}`}>
                       {on ? "✓" : ""}
                     </span>
                     <span className="truncate text-slate-700">{o.label}</span>

@@ -278,7 +278,7 @@ export async function restoreVersion(id: number, versionId: number): Promise<Ok>
   return done();
 }
 
-/** Admin: switch off every public link at once (files go back to "Looms & Berries"). */
+/** Admin: switch off every public link at once (files go back to "Donetella"). */
 export async function turnOffAllPublicLinks(): Promise<{ ok: boolean; files: number; bundles: number }> {
   const user = await requireUser();
   if (user.role !== "ADMIN") return { ok: false, files: 0, bundles: 0 };
