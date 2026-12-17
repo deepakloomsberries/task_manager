@@ -209,7 +209,7 @@ export default async function MyLeavePage(props: { searchParams: Promise<{ error
           <div className="card p-5">
             <div className="mb-3 flex items-baseline justify-between">
               <h2 className="font-semibold">🎉 Upcoming holidays · {user.company.code}</h2>
-              <a href="/leave/holidays" className="text-xs text-sky-700 hover:underline dark:text-sky-400">
+              <a href="/leave/holidays" className="text-xs text-brand-700 hover:underline dark:text-brand-400">
                 All holidays
               </a>
             </div>

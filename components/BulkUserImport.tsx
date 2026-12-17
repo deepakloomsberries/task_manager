@@ -15,7 +15,7 @@ type Report = { created: number; updated: number; skipped: number; failed: numbe
 
 const STATUS_STYLE: Record<RowResult["status"], string> = {
   created: "bg-green-100 text-green-700",
-  updated: "bg-sky-100 text-sky-700",
+  updated: "bg-brand-100 text-brand-700",
   skipped: "bg-amber-100 text-amber-700",
   error: "bg-red-100 text-red-700",
 };
@@ -107,7 +107,7 @@ export default function BulkUserImport() {
             <span className="rounded-full bg-green-100 px-3 py-1 font-medium text-green-700">
               {report.created} created
             </span>
-            <span className="rounded-full bg-sky-100 px-3 py-1 font-medium text-sky-700">
+            <span className="rounded-full bg-brand-100 px-3 py-1 font-medium text-brand-700">
               {report.updated} updated
             </span>
             <span className="rounded-full bg-amber-100 px-3 py-1 font-medium text-amber-700">

@@ -4,22 +4,25 @@ import ChunkErrorRecovery from "@/components/ChunkErrorRecovery";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://task.donetella.com"),
-  title: "Looms & Berries Tasks",
-  description: "Internal task management for Looms & Berries",
+  title: "Donetella Tasks",
+  description: "Donetella Tasks — internal task management. Feel the luxury.",
   manifest: "/manifest.webmanifest",
   icons: {
-    icon: "/icon-192.png",
+    icon: [
+      { url: "/favicon.svg", type: "image/svg+xml" },
+      { url: "/icon-192.png", type: "image/png", sizes: "192x192" },
+    ],
     apple: "/apple-touch-icon.png",
   },
   appleWebApp: {
     capable: true,
     statusBarStyle: "default",
-    title: "LB Tasks",
+    title: "Donetella",
   },
 };
 
 export const viewport: Viewport = {
-  themeColor: "#0284c7",
+  themeColor: "#373435",
   width: "device-width",
   initialScale: 1,
 };

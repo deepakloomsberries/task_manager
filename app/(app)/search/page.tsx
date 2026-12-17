@@ -128,7 +128,7 @@ export default async function SearchPage(
           <div className="divide-y divide-slate-100">
             {documents.map((d) => (
               <a key={d.id} href={`/api/files/${d.id}`} target="_blank" className="block px-5 py-3 hover:bg-slate-50">
-                <div className="text-sm font-medium text-sky-700">{d.originalName}</div>
+                <div className="text-sm font-medium text-brand-700">{d.originalName}</div>
                 <div className="text-xs text-slate-500">Uploaded by {d.uploadedBy?.name ?? `${d.clientContact?.name ?? "Client"} (client)`}</div>
               </a>
             ))}

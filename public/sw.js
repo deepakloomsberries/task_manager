@@ -1,7 +1,7 @@
 // Minimal service worker: enables PWA installation and provides a small
 // offline fallback for navigation requests. All data requests go to the
 // network — this is an online-first internal application.
-const CACHE = "lb-tasks-v2";
+const CACHE = "donetella-tasks-v3";
 
 self.addEventListener("install", (event) => {
   self.skipWaiting();
@@ -26,7 +26,7 @@ self.addEventListener("push", (event) => {
   } catch (e) {
     data = { body: event.data && event.data.text ? event.data.text() : "" };
   }
-  const title = data.title || "Looms & Berries Tasks";
+  const title = data.title || "Donetella Tasks";
   const options = {
     body: data.body || "",
     icon: "/icon-192.png",

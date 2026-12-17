@@ -18,7 +18,7 @@ export default function BundleRowActions({ id, token, disabled }: { id: number; 
           setCopied(true);
           setTimeout(() => setCopied(false), 1500);
         }}
-        className="text-sky-700 hover:underline"
+        className="text-brand-700 hover:underline"
       >
         {copied ? "✓ Copied" : "Copy link"}
       </button>

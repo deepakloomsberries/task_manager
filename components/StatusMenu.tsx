@@ -99,7 +99,7 @@ export default function StatusMenu({
                   <span className="block font-medium">{c.label}</span>
                   <span className="block text-xs text-slate-500">{c.hint}</span>
                 </span>
-                {current === c.value && <span className="text-sky-600">✓</span>}
+                {current === c.value && <span className="text-brand-600">✓</span>}
               </button>
             );
           })}

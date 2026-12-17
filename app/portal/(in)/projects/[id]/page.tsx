@@ -71,7 +71,7 @@ export default async function PortalProject(props: { params: Promise<{ id: strin
             {project.tasks.map((t) => (
               <tr key={t.id} className="hover:bg-slate-50 dark:hover:bg-slate-800/50">
                 <td className="td">
-                  <Link href={`/portal/tasks/${t.id}`} className="font-medium text-sky-700 hover:underline dark:text-sky-400">
+                  <Link href={`/portal/tasks/${t.id}`} className="font-medium text-brand-700 hover:underline dark:text-brand-400">
                     {t.title}
                   </Link>
                   <div className="text-xs text-slate-400">

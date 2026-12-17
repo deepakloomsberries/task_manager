@@ -115,7 +115,7 @@ export default async function TimesheetPage(
             </Link>
           )}
           <div className="text-right">
-            <div className="text-2xl font-bold text-sky-600">{fmtHours(rangeTotal)}</div>
+            <div className="text-2xl font-bold text-brand-600">{fmtHours(rangeTotal)}</div>
             <div className="text-xs text-slate-500">{label}</div>
           </div>
         </div>
@@ -214,11 +214,11 @@ export default async function TimesheetPage(
                 <span className="text-[10px] text-slate-500">{d.hours > 0 ? fmtHours(d.hours) : ""}</span>
                 <div className="flex h-16 w-full items-end rounded bg-slate-100">
                   <div
-                    className={`w-full rounded ${d.isToday ? "bg-sky-500" : "bg-sky-300"}`}
+                    className={`w-full rounded ${d.isToday ? "bg-brand-500" : "bg-brand-300"}`}
                     style={{ height: `${pct}%` }}
                   />
                 </div>
-                <span className={`text-[10px] ${d.isToday ? "font-semibold text-sky-600" : "text-slate-400"}`}>
+                <span className={`text-[10px] ${d.isToday ? "font-semibold text-brand-600" : "text-slate-400"}`}>
                   {d.label}
                 </span>
               </div>
@@ -309,7 +309,7 @@ export default async function TimesheetPage(
                 // in the active-tasks list (e.g. it's since been completed).
                 const hasTask = e.taskId && tasks.some((t) => t.id === e.taskId);
                 return (
-                  <tr key={e.id} className="bg-sky-50/50 dark:bg-sky-950/20">
+                  <tr key={e.id} className="bg-brand-50/50 dark:bg-brand-950/20">
                     <td colSpan={7} className="td">
                       <form action={updateTimeEntry} className="grid items-end gap-3 md:grid-cols-6">
                         <input type="hidden" name="id" value={e.id} />
@@ -383,7 +383,7 @@ export default async function TimesheetPage(
                       {e.source === "timer" && (
                         <span
                           title="Tracked with the task timer"
-                          className="badge bg-sky-100 text-sky-700 !px-1.5 !py-0 text-[10px]"
+                          className="badge bg-brand-100 text-brand-700 !px-1.5 !py-0 text-[10px]"
                         >
                           ⏱
                         </span>
@@ -398,7 +398,7 @@ export default async function TimesheetPage(
                       <span className="text-xs text-slate-400" title="This week is locked">🔒</span>
                     ) : (
                       <div className="flex justify-end gap-3 text-xs">
-                        <Link href={editHref(e.id)} className="text-sky-600 hover:underline">
+                        <Link href={editHref(e.id)} className="text-brand-600 hover:underline">
                           Edit
                         </Link>
                         <form action={deleteTimeEntry}>

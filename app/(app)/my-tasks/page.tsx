@@ -68,7 +68,7 @@ function Section({ title, accent, tasks, back }: { title: string; accent: string
                 </ConfirmButton>
               </form>
               <div className="min-w-0 flex-1">
-                <Link href={taskHref(t.id, "/my-tasks")} className="text-sm font-medium hover:text-sky-700">
+                <Link href={taskHref(t.id, "/my-tasks")} className="text-sm font-medium hover:text-brand-700">
                   {t.title}
                 </Link>
                 <div className="flex flex-wrap items-center gap-2 text-xs text-slate-500">
@@ -154,7 +154,7 @@ export default async function MyTasksPage(
             href={f.key === "all" ? "/my-tasks" : `/my-tasks?filter=${f.key}`}
             className={`rounded-full px-3 py-1 text-xs font-medium ${
               filter === f.key
-                ? "bg-sky-600 text-white"
+                ? "bg-brand-600 text-white"
                 : "bg-slate-100 text-slate-600 hover:bg-slate-200 dark:bg-slate-700 dark:text-slate-300"
             }`}
           >
@@ -175,7 +175,7 @@ export default async function MyTasksPage(
 
       <Section title="Overdue" accent="bg-red-500" tasks={overdue} back={back} />
       <Section title="Due today" accent="bg-amber-500" tasks={today} back={back} />
-      <Section title="This week" accent="bg-sky-500" tasks={thisWeek} back={back} />
+      <Section title="This week" accent="bg-brand-500" tasks={thisWeek} back={back} />
       <Section title="Later" accent="bg-slate-400" tasks={later} back={back} />
       <Section title="No due date" accent="bg-slate-300" tasks={noDate} back={back} />
     </div>

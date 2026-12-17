@@ -7,7 +7,7 @@ export const TASK_STATUSES = [
 
 export const TASK_PRIORITIES = [
   { value: "LOW", label: "Low", badge: "bg-slate-100 text-slate-600" },
-  { value: "MEDIUM", label: "Medium", badge: "bg-sky-100 text-sky-700" },
+  { value: "MEDIUM", label: "Medium", badge: "bg-brand-100 text-brand-700" },
   { value: "HIGH", label: "High", badge: "bg-orange-100 text-orange-700" },
   { value: "URGENT", label: "Urgent", badge: "bg-red-100 text-red-700" },
 ];
@@ -69,7 +69,7 @@ export const NOTE_COLORS: { value: string; card: string; swatch: string }[] = [
   { value: "yellow", card: "bg-amber-50 border-amber-200", swatch: "bg-amber-200 border-amber-300" },
   { value: "green", card: "bg-green-50 border-green-200", swatch: "bg-green-200 border-green-300" },
   { value: "teal", card: "bg-teal-50 border-teal-200", swatch: "bg-teal-200 border-teal-300" },
-  { value: "blue", card: "bg-sky-50 border-sky-200", swatch: "bg-sky-200 border-sky-300" },
+  { value: "blue", card: "bg-brand-50 border-brand-200", swatch: "bg-brand-200 border-brand-300" },
   { value: "purple", card: "bg-purple-50 border-purple-200", swatch: "bg-purple-200 border-purple-300" },
   { value: "pink", card: "bg-pink-50 border-pink-200", swatch: "bg-pink-200 border-pink-300" },
 ];
@@ -79,7 +79,7 @@ export function noteCard(color: string) {
 }
 
 const AVATAR_COLORS = [
-  "bg-sky-600",
+  "bg-brand-600",
   "bg-emerald-600",
   "bg-violet-600",
   "bg-rose-600",

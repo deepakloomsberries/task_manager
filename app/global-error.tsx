@@ -29,7 +29,7 @@ export default function GlobalError({ error }: { error: Error & { digest?: strin
           >
             <div style={{ fontSize: 36, marginBottom: 8 }}>⚠️</div>
             <h1 style={{ fontSize: 18, fontWeight: 700, marginBottom: 8, color: "#0f172a" }}>
-              Looms &amp; Berries Tasks hit a problem
+              Donetella Tasks hit a problem
             </h1>
             <p style={{ fontSize: 14, color: "#64748b", marginBottom: 24 }}>
               Something broke loading the app shell. Reloading almost always fixes this.
@@ -37,7 +37,7 @@ export default function GlobalError({ error }: { error: Error & { digest?: strin
             <button
               onClick={() => window.location.reload()}
               style={{
-                background: "#0284c7",
+                background: "#373435",
                 color: "#fff",
                 border: "none",
                 borderRadius: 8,

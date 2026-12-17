@@ -1,5 +1,6 @@
 import { login } from "@/lib/actions/auth";
 import PasswordField from "@/components/PasswordField";
+import { BrandLockup } from "@/components/BrandLogo";
 
 export default async function LoginPage(
   props: {
@@ -8,13 +9,11 @@ export default async function LoginPage(
 ) {
   const searchParams = await props.searchParams;
   return (
-    <main className="flex min-h-screen items-center justify-center bg-gradient-to-br from-sky-50 via-slate-50 to-slate-100 p-4">
+    <main className="flex min-h-screen items-center justify-center bg-gradient-to-br from-brand-50 via-slate-50 to-slate-100 p-4">
       <div className="card w-full max-w-md p-8">
         <div className="mb-8 text-center">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/icon-192.png" alt="" className="mx-auto mb-4 h-14 w-14 rounded-2xl shadow-sm" />
-          <div className="mb-2 text-3xl font-bold">
-            Looms <span className="text-sky-600">&amp;</span> Berries
+          <div className="mb-4">
+            <BrandLockup className="h-32" />
           </div>
           <p className="text-sm text-slate-500">
             Internal Task Management — sign in with your company email
@@ -66,7 +65,7 @@ export default async function LoginPage(
         </form>
 
         <p className="mt-4 text-center text-sm">
-          <a href="/forgot" className="text-sky-600 hover:underline">Forgot password?</a>
+          <a href="/forgot" className="text-brand-600 hover:underline">Forgot password?</a>
         </p>
 
         <p className="mt-6 text-center text-xs text-slate-400">

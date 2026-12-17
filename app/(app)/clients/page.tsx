@@ -131,7 +131,7 @@ export default async function ClientsPage(props: { searchParams: Promise<{ ok?: 
                       const approved = shared.filter((t) => t.clientStatus === "APPROVED").length;
                       return (
                         <li key={p.id} className="flex items-center gap-3 py-2 text-sm">
-                          <a href={`/projects/${p.id}`} className="flex-1 font-medium text-sky-700 hover:underline dark:text-sky-400">
+                          <a href={`/projects/${p.id}`} className="flex-1 font-medium text-brand-700 hover:underline dark:text-brand-400">
                             {p.name}
                           </a>
                           <span className="text-xs text-slate-500">
@@ -222,7 +222,7 @@ export default async function ClientsPage(props: { searchParams: Promise<{ ok?: 
                   </ul>
                 )}
                 <details className="rounded-lg border border-dashed border-slate-300 p-3 dark:border-slate-600">
-                  <summary className="cursor-pointer text-sm font-medium text-sky-700 dark:text-sky-400">＋ Add a person</summary>
+                  <summary className="cursor-pointer text-sm font-medium text-brand-700 dark:text-brand-400">＋ Add a person</summary>
                   <form action={addClientContact} className="mt-3 space-y-2">
                     <input type="hidden" name="clientId" value={c.id} />
                     <input name="name" required maxLength={100} className="input" placeholder="Full name" />

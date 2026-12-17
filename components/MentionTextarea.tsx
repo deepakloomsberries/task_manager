@@ -151,7 +151,7 @@ export default function MentionTextarea({
                   pick(u);
                 }}
                 className={`flex w-full items-center gap-2 px-3 py-1.5 text-left text-sm ${
-                  i === hi ? "bg-sky-50" : "hover:bg-slate-50"
+                  i === hi ? "bg-brand-50" : "hover:bg-slate-50"
                 }`}
               >
                 <span

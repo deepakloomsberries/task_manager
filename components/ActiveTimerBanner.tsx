@@ -23,20 +23,20 @@ export default function ActiveTimerBanner({
   const elapsed = (now - new Date(startedAt).getTime()) / 1000;
 
   return (
-    <div className="card flex flex-wrap items-center gap-4 border-sky-200 bg-sky-50 p-4 dark:border-sky-900/60 dark:bg-sky-950/40">
+    <div className="card flex flex-wrap items-center gap-4 border-brand-200 bg-brand-50 p-4 dark:border-brand-900/60 dark:bg-brand-950/40">
       <span className="relative flex h-3 w-3">
-        <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-sky-400 opacity-75" />
-        <span className="relative inline-flex h-3 w-3 rounded-full bg-sky-500" />
+        <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-brand-400 opacity-75" />
+        <span className="relative inline-flex h-3 w-3 rounded-full bg-brand-500" />
       </span>
       <div className="min-w-0 flex-1">
-        <div className="text-xs font-medium uppercase tracking-wide text-sky-600 dark:text-sky-400">
+        <div className="text-xs font-medium uppercase tracking-wide text-brand-600 dark:text-brand-400">
           Currently timing
         </div>
         <Link href={`/tasks/${taskId}`} className="truncate font-semibold text-slate-800 hover:underline dark:text-slate-100">
           {title}
         </Link>
       </div>
-      <span className="font-mono text-2xl font-bold tabular-nums text-sky-600 dark:text-sky-400" suppressHydrationWarning>
+      <span className="font-mono text-2xl font-bold tabular-nums text-brand-600 dark:text-brand-400" suppressHydrationWarning>
         {fmtDuration(elapsed)}
       </span>
       <div className="flex gap-2">

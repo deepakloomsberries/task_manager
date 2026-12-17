@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
+import BrandLogo from "@/components/BrandLogo";
 
-const TITLE = "Looms & Berries Tasks — Work management for real teams";
+const TITLE = "Donetella Tasks — Work management for real teams";
 const DESCRIPTION =
   "Tasks, projects, time tracking, team chat and AI in one place. Built and battle-tested by a team running daily operations across India, the UAE and Saudi Arabia.";
 const OG_IMAGE = "/marketing/dashboard.png";
@@ -15,10 +16,10 @@ export const metadata: Metadata = {
     title: TITLE,
     description: DESCRIPTION,
     url: "/about",
-    siteName: "Looms & Berries Tasks",
+    siteName: "Donetella Tasks",
     type: "website",
     locale: "en_US",
-    images: [{ url: OG_IMAGE, width: 1440, height: 960, alt: "Looms & Berries Tasks dashboard" }],
+    images: [{ url: OG_IMAGE, width: 1440, height: 960, alt: "Donetella Tasks dashboard" }],
   },
   twitter: {
     card: "summary_large_image",
@@ -30,7 +31,7 @@ export const metadata: Metadata = {
 
 const CONTACT_EMAIL = "sales@loomsberries.com";
 const CONTACT_HREF = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(
-  "Interested in Looms & Berries Tasks"
+  "Interested in Donetella Tasks"
 )}`;
 
 const LANGUAGES = [
@@ -293,7 +294,7 @@ export default function AboutPage() {
   const structuredData = {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
-    name: "Looms & Berries Tasks",
+    name: "Donetella Tasks",
     description: DESCRIPTION,
     url: "https://task.donetella.com/about",
     applicationCategory: "BusinessApplication",
@@ -313,7 +314,7 @@ export default function AboutPage() {
     <div className="bg-white text-slate-900 dark:bg-slate-950 dark:text-slate-100">
       <a
         href="#main-content"
-        className="sr-only rounded-lg bg-sky-600 px-4 py-2 text-sm font-medium text-white focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50"
+        className="sr-only rounded-lg bg-brand-600 px-4 py-2 text-sm font-medium text-white focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50"
       >
         Skip to content
       </a>
@@ -324,9 +325,9 @@ export default function AboutPage() {
       {/* Nav */}
       <header className="sticky top-0 z-30 border-b border-slate-200 bg-white/90 backdrop-blur dark:border-slate-800 dark:bg-slate-950/90">
         <div className="mx-auto flex max-w-6xl items-center justify-between gap-2 px-4 py-3 sm:px-5 sm:py-4">
-          <div className="whitespace-nowrap text-base font-bold sm:text-lg">
-            Looms <span className="text-sky-600">&amp;</span> Berries
-            <span className="ml-1.5 hidden font-normal text-slate-400 sm:inline">Tasks</span>
+          <div className="flex items-center whitespace-nowrap text-base sm:text-lg">
+            <BrandLogo />
+            <span className="ml-2 hidden text-slate-400 sm:inline">Tasks</span>
           </div>
           <nav className="hidden items-center gap-6 text-sm font-medium text-slate-600 dark:text-slate-300 md:flex">
             <a href="#features" className="hover:text-slate-900 dark:hover:text-white">
@@ -397,18 +398,18 @@ export default function AboutPage() {
       <section id="main-content" className="relative overflow-hidden">
         <div
           aria-hidden
-          className="pointer-events-none absolute inset-x-0 -top-40 -z-10 h-[32rem] bg-[radial-gradient(60%_60%_at_50%_0%,theme(colors.sky.100),transparent)] dark:bg-[radial-gradient(60%_60%_at_50%_0%,theme(colors.sky.950),transparent)]"
+          className="pointer-events-none absolute inset-x-0 -top-40 -z-10 h-[32rem] bg-[radial-gradient(60%_60%_at_50%_0%,theme(colors.brand.100),transparent)] dark:bg-[radial-gradient(60%_60%_at_50%_0%,theme(colors.brand.950),transparent)]"
         />
         <div className="mx-auto max-w-6xl px-5 pb-16 pt-16 sm:pb-24 sm:pt-24">
           <div className="mx-auto max-w-3xl text-center">
-            <span className="inline-flex items-center gap-1.5 rounded-full bg-sky-50 px-3 py-1 text-xs font-semibold text-sky-700 ring-1 ring-sky-200 dark:bg-sky-950/40 dark:text-sky-300 dark:ring-sky-900">
+            <span className="inline-flex items-center gap-1.5 rounded-full bg-brand-50 px-3 py-1 text-xs font-semibold text-brand-700 ring-1 ring-brand-200 dark:bg-brand-950/40 dark:text-brand-300 dark:ring-brand-900">
               Task &amp; team management
             </span>
             <h1 className="mt-5 text-4xl font-bold tracking-tight sm:text-5xl">
               One place to run tasks, time, chat and your whole team.
             </h1>
             <p className="mx-auto mt-5 max-w-2xl text-lg text-slate-600 dark:text-slate-300">
-              Looms &amp; Berries Tasks brings task management, project tracking, time sheets, team
+              Donetella Tasks brings task management, project tracking, time sheets, team
               chat and AI into a single tool — built by a real operations team and used every day
               to run business across three countries.
             </p>
@@ -422,14 +423,14 @@ export default function AboutPage() {
             </div>
             <p className="mt-4 text-sm text-slate-500 dark:text-slate-400">
               Already on the team?{" "}
-              <Link href="/use" className="font-medium text-sky-700 hover:underline dark:text-sky-400">
+              <Link href="/use" className="font-medium text-brand-700 hover:underline dark:text-brand-400">
                 Read the step-by-step guide →
               </Link>
             </p>
           </div>
 
           <div className="mx-auto mt-14 max-w-5xl">
-            <Screenshot src="/marketing/dashboard.png" alt="Looms & Berries Tasks dashboard" priority />
+            <Screenshot src="/marketing/dashboard.png" alt="Donetella Tasks dashboard" priority />
           </div>
         </div>
       </section>
@@ -439,7 +440,7 @@ export default function AboutPage() {
         <div className="mx-auto grid max-w-5xl grid-cols-2 gap-x-4 gap-y-6 px-5 py-8 sm:grid-cols-4 sm:gap-6">
           {STATS.map((s) => (
             <div key={s.label} className="text-center">
-              <div className="text-3xl font-bold tracking-tight text-sky-700 dark:text-sky-400 sm:text-4xl">
+              <div className="text-3xl font-bold tracking-tight text-brand-700 dark:text-brand-400 sm:text-4xl">
                 {s.value}
               </div>
               <div className="mt-1 text-xs font-medium text-slate-500 dark:text-slate-400 sm:text-sm">
@@ -541,7 +542,7 @@ export default function AboutPage() {
           <div className="mt-14 space-y-14">
             {FEATURE_GROUPS.map((group) => (
               <div key={group.title}>
-                <h3 className="text-sm font-semibold uppercase tracking-wide text-sky-700 dark:text-sky-400">
+                <h3 className="text-sm font-semibold uppercase tracking-wide text-brand-700 dark:text-brand-400">
                   {group.title}
                 </h3>
                 <div className="mt-5 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
@@ -576,17 +577,17 @@ export default function AboutPage() {
               <li key={h.title} className="relative">
                 <Link
                   href={`/use#${h.anchor}`}
-                  className="group block h-full rounded-2xl border border-slate-200 p-6 transition hover:-translate-y-1 hover:border-sky-300 hover:shadow-lg dark:border-slate-700 dark:hover:border-sky-700"
+                  className="group block h-full rounded-2xl border border-slate-200 p-6 transition hover:-translate-y-1 hover:border-brand-300 hover:shadow-lg dark:border-slate-700 dark:hover:border-brand-700"
                 >
                   <div className="flex items-center gap-3">
-                    <span className="flex h-9 w-9 items-center justify-center rounded-full bg-sky-600 text-sm font-bold text-white">
+                    <span className="flex h-9 w-9 items-center justify-center rounded-full bg-brand-600 text-sm font-bold text-white">
                       {i + 1}
                     </span>
                     <span className="text-2xl">{h.icon}</span>
                   </div>
                   <h3 className="mt-4 font-semibold">{h.title}</h3>
                   <p className="mt-2 text-sm text-slate-600 dark:text-slate-300">{h.body}</p>
-                  <span className="mt-4 inline-block text-sm font-medium text-sky-700 group-hover:underline dark:text-sky-400">
+                  <span className="mt-4 inline-block text-sm font-medium text-brand-700 group-hover:underline dark:text-brand-400">
                     See how →
                   </span>
                 </Link>
@@ -648,17 +649,17 @@ export default function AboutPage() {
       </section>
 
       {/* CTA */}
-      <section id="contact" className="scroll-mt-16 border-t border-slate-200 bg-gradient-to-br from-slate-900 to-sky-900 dark:border-slate-800">
+      <section id="contact" className="scroll-mt-16 border-t border-slate-200 bg-gradient-to-br from-slate-900 to-brand-900 dark:border-slate-800">
         <div className="mx-auto max-w-3xl px-5 py-20 text-center text-white">
           <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">Want this running for your team?</h2>
-          <p className="mx-auto mt-4 max-w-xl text-sky-50/90">
+          <p className="mx-auto mt-4 max-w-xl text-brand-50/90">
             Get in touch and we&apos;ll walk you through it — tasks, time tracking, chat with live
             translation and AI, set up on your own domain.
           </p>
           <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
             <a
               href={CONTACT_HREF}
-              className="rounded-lg bg-white px-6 py-3 text-base font-semibold text-sky-800 shadow-sm hover:bg-sky-50"
+              className="rounded-lg bg-white px-6 py-3 text-base font-semibold text-brand-800 shadow-sm hover:bg-brand-50"
             >
               Email {CONTACT_EMAIL}
             </a>
@@ -670,7 +671,7 @@ export default function AboutPage() {
       <footer className="border-t border-slate-200 py-8 dark:border-slate-800">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-5 text-sm text-slate-500 dark:text-slate-400">
           <span>
-            © {new Date().getFullYear()} Looms &amp; Berries Tasks
+            © {new Date().getFullYear()} Donetella Tasks
           </span>
           <div className="flex gap-4">
             <Link href="/use" className="hover:text-slate-700 dark:hover:text-slate-200">

@@ -230,7 +230,7 @@ export default async function DocumentsPage(props: { searchParams: Promise<SP> }
             key={t.key}
             href={t.key === "all" ? "/documents" : `/documents?tab=${t.key}`}
             className={`-mb-px border-b-2 px-3 py-2 text-sm font-medium ${
-              tab === t.key ? "border-sky-600 text-sky-700 dark:text-sky-400" : "border-transparent text-slate-500 hover:text-slate-800 dark:hover:text-slate-200"
+              tab === t.key ? "border-brand-600 text-brand-700 dark:text-brand-400" : "border-transparent text-slate-500 hover:text-slate-800 dark:hover:text-slate-200"
             }`}
           >
             {t.label}

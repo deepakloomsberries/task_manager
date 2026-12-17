@@ -123,7 +123,7 @@ export default async function TeamTimesheetPage(
             ⇩ Export all (CSV)
           </a>
           <div className="text-right">
-            <div className="text-2xl font-bold text-sky-600">{fmtHours(grandTotal)}</div>
+            <div className="text-2xl font-bold text-brand-600">{fmtHours(grandTotal)}</div>
             <div className="text-xs text-slate-500">
               {contributors} {contributors === 1 ? "person" : "people"}
             </div>
@@ -223,7 +223,7 @@ export default async function TeamTimesheetPage(
                   <td className="td">
                     <div className="flex items-center gap-2">
                       <div className="h-2 flex-1 overflow-hidden rounded-full bg-slate-100">
-                        <div className="h-full rounded-full bg-sky-500" style={{ width: `${pct}%` }} />
+                        <div className="h-full rounded-full bg-brand-500" style={{ width: `${pct}%` }} />
                       </div>
                       <span className="w-16 shrink-0 text-right text-sm font-medium">
                         {fmtHours(r.hours)}
@@ -234,11 +234,11 @@ export default async function TeamTimesheetPage(
                     <div className="flex justify-end gap-3 text-xs">
                       <Link
                         href={rowHref(r.user.id)}
-                        className={`hover:underline ${selectedId === r.user.id ? "font-semibold text-sky-700" : "text-sky-600"}`}
+                        className={`hover:underline ${selectedId === r.user.id ? "font-semibold text-brand-700" : "text-brand-600"}`}
                       >
                         {selectedId === r.user.id ? "Viewing" : "View"}
                       </Link>
-                      <a href={`${exportBase}&user=${r.user.id}`} className="text-slate-400 hover:text-sky-600">
+                      <a href={`${exportBase}&user=${r.user.id}`} className="text-slate-400 hover:text-brand-600">
                         Export
                       </a>
                     </div>
@@ -284,7 +284,7 @@ export default async function TeamTimesheetPage(
                   <div key={name} className="flex items-center gap-3 text-sm">
                     <span className="w-40 shrink-0 truncate text-slate-600">{name}</span>
                     <div className="h-1.5 flex-1 overflow-hidden rounded-full bg-slate-100">
-                      <div className="h-full rounded-full bg-sky-500" style={{ width: `${pct}%` }} />
+                      <div className="h-full rounded-full bg-brand-500" style={{ width: `${pct}%` }} />
                     </div>
                     <span className="w-16 shrink-0 text-right font-medium">{fmtHours(hours)}</span>
                   </div>

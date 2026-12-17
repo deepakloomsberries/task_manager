@@ -21,7 +21,7 @@ const WEEKLY_CAPACITY = 40; // hours
 /** Colour a day cell by estimated hours of work due that day. */
 function loadClass(h: number) {
   if (h <= 0) return "bg-slate-50 text-slate-300 dark:bg-slate-800";
-  if (h <= DAILY_CAPACITY / 2) return "bg-sky-100 text-sky-700";
+  if (h <= DAILY_CAPACITY / 2) return "bg-brand-100 text-brand-700";
   if (h <= DAILY_CAPACITY) return "bg-amber-100 text-amber-700";
   return "bg-red-100 text-red-700";
 }
@@ -202,7 +202,7 @@ export default async function WorkloadPage(
           </p>
         </div>
         <div className="text-right">
-          <div className="text-2xl font-bold text-sky-600">{fmtHours(teamEstimate)}</div>
+          <div className="text-2xl font-bold text-brand-600">{fmtHours(teamEstimate)}</div>
           <div className="text-xs text-slate-500">estimated · {heavyCount} over capacity</div>
         </div>
       </div>
@@ -300,7 +300,7 @@ export default async function WorkloadPage(
             {rows.map((r) => (
               <tr key={r.user.id} className="hover:bg-slate-50">
                 <td className="td">
-                  <Link href={`/people/${r.user.id}`} className="flex items-center gap-2 hover:text-sky-700" title="View profile">
+                  <Link href={`/people/${r.user.id}`} className="flex items-center gap-2 hover:text-brand-700" title="View profile">
                     <UserAvatar user={r.user} size={28} presence={r.user} />
                     <span>
                       <span className="font-medium">{r.user.name}</span>
@@ -362,7 +362,7 @@ export default async function WorkloadPage(
 
       <div className="flex flex-wrap items-center gap-3 px-1 text-[11px] text-slate-500">
         <span>Estimated hours due per day:</span>
-        <span className="flex items-center gap-1"><span className="h-3 w-3 rounded-sm bg-sky-100" /> ≤{DAILY_CAPACITY / 2}h</span>
+        <span className="flex items-center gap-1"><span className="h-3 w-3 rounded-sm bg-brand-100" /> ≤{DAILY_CAPACITY / 2}h</span>
         <span className="flex items-center gap-1"><span className="h-3 w-3 rounded-sm bg-amber-100" /> ≤{DAILY_CAPACITY}h</span>
         <span className="flex items-center gap-1"><span className="h-3 w-3 rounded-sm bg-red-100" /> &gt;{DAILY_CAPACITY}h</span>
         <span className="text-slate-400">· “·” = tasks with no estimate</span>

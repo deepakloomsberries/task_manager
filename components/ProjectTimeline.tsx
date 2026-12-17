@@ -139,7 +139,7 @@ export default function ProjectTimeline({
               <div key={t.id} className="flex items-center gap-2">
                 <Link
                   href={back ? taskHref(t.id, back) : `/tasks/${t.id}`}
-                  className="shrink-0 truncate text-xs font-medium hover:text-sky-700"
+                  className="shrink-0 truncate text-xs font-medium hover:text-brand-700"
                   style={{ width: "12rem" }}
                   title={t.title}
                 >
@@ -161,7 +161,7 @@ export default function ProjectTimeline({
                     className={`absolute top-1 h-4 rounded ${BAR[t.status] ?? "bg-slate-400"} ${
                       blocked ? "ring-1 ring-red-500 ring-offset-1" : ""
                     } ${canReschedule ? "cursor-grab active:cursor-grabbing" : ""} ${
-                      dragging ? "z-20 shadow-md ring-2 ring-sky-400" : "z-10"
+                      dragging ? "z-20 shadow-md ring-2 ring-brand-400" : "z-10"
                     }`}
                     style={{
                       left: `${left}%`,

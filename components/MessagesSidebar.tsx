@@ -59,7 +59,7 @@ export default function MessagesSidebar({ conversations, users }: { conversation
           title="Start a new conversation"
           aria-label="Start a new conversation"
           className={`flex h-8 w-8 items-center justify-center rounded-full text-lg transition-colors ${
-            showNew ? "bg-sky-600 text-white" : "bg-slate-100 text-slate-600 hover:bg-slate-200 dark:bg-slate-700 dark:text-slate-200 dark:hover:bg-slate-600"
+            showNew ? "bg-brand-600 text-white" : "bg-slate-100 text-slate-600 hover:bg-slate-200 dark:bg-slate-700 dark:text-slate-200 dark:hover:bg-slate-600"
           }`}
         >
           {showNew ? "✕" : "+"}
@@ -87,7 +87,7 @@ export default function MessagesSidebar({ conversations, users }: { conversation
                   onClick={() => setTab(t)}
                   className={`rounded-full px-3 py-1 text-xs font-medium transition-colors ${
                     tab === t
-                      ? "bg-sky-600 text-white"
+                      ? "bg-brand-600 text-white"
                       : "bg-slate-100 text-slate-600 hover:bg-slate-200 dark:bg-slate-700 dark:text-slate-200 dark:hover:bg-slate-600"
                   }`}
                 >
@@ -113,7 +113,7 @@ export default function MessagesSidebar({ conversations, users }: { conversation
                 href={`/messages/${c.partner.id}`}
                 className={`flex items-center gap-3 border-b border-slate-50 px-4 py-3 transition-colors dark:border-slate-700/50 ${
                   activeId === c.partner.id
-                    ? "bg-sky-50 dark:bg-sky-900/20"
+                    ? "bg-brand-50 dark:bg-brand-900/20"
                     : "hover:bg-slate-50 dark:hover:bg-slate-700/40"
                 }`}
               >
@@ -121,7 +121,7 @@ export default function MessagesSidebar({ conversations, users }: { conversation
                 <div className="min-w-0 flex-1">
                   <div className="flex items-center justify-between gap-2">
                     <span className="truncate text-sm font-medium">{c.partner.name}</span>
-                    <span className={`shrink-0 text-[11px] ${c.unread > 0 ? "font-semibold text-sky-600" : "text-slate-400"}`}>
+                    <span className={`shrink-0 text-[11px] ${c.unread > 0 ? "font-semibold text-brand-600" : "text-slate-400"}`}>
                       {fmtChatListTime(c.lastAt)}
                     </span>
                   </div>
@@ -131,7 +131,7 @@ export default function MessagesSidebar({ conversations, users }: { conversation
                       {c.lastBody || " "}
                     </span>
                     {c.unread > 0 && (
-                      <span className="flex h-5 min-w-5 shrink-0 items-center justify-center rounded-full bg-sky-600 px-1.5 text-[11px] font-semibold text-white">
+                      <span className="flex h-5 min-w-5 shrink-0 items-center justify-center rounded-full bg-brand-600 px-1.5 text-[11px] font-semibold text-white">
                         {c.unread}
                       </span>
                     )}

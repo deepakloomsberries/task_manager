@@ -94,7 +94,7 @@ function renderBody(text: string, mine: boolean, query: string) {
           href={part}
           target="_blank"
           rel="noreferrer"
-          className={`underline ${mine ? "text-white" : "text-sky-600 dark:text-sky-400"}`}
+          className={`underline ${mine ? "text-white" : "text-brand-600 dark:text-brand-400"}`}
         >
           {part}
         </a>
@@ -135,7 +135,7 @@ function AttachmentList({ atts, mine }: { atts: Att[]; mine: boolean }) {
             key={a.id}
             href={`/api/files/${a.id}?download=1`}
             className={`flex items-center gap-2 rounded-lg px-2.5 py-1.5 text-xs ${
-              mine ? "bg-sky-700/40" : "bg-white/70 dark:bg-slate-800/70"
+              mine ? "bg-brand-700/40" : "bg-white/70 dark:bg-slate-800/70"
             }`}
           >
             <span className="text-base">📎</span>
@@ -765,11 +765,11 @@ export default function ChatThread({
         <div className="min-w-0">
           <h1 className="truncate font-semibold leading-tight">{other.name}</h1>
           {partnerTyping ? (
-            <p className="flex items-center gap-1.5 text-xs font-medium text-sky-600 dark:text-sky-400">
+            <p className="flex items-center gap-1.5 text-xs font-medium text-brand-600 dark:text-brand-400">
               <span className="flex gap-0.5">
-                <span className="h-1.5 w-1.5 animate-bounce rounded-full bg-sky-500" style={{ animationDelay: "0ms" }} />
-                <span className="h-1.5 w-1.5 animate-bounce rounded-full bg-sky-500" style={{ animationDelay: "150ms" }} />
-                <span className="h-1.5 w-1.5 animate-bounce rounded-full bg-sky-500" style={{ animationDelay: "300ms" }} />
+                <span className="h-1.5 w-1.5 animate-bounce rounded-full bg-brand-500" style={{ animationDelay: "0ms" }} />
+                <span className="h-1.5 w-1.5 animate-bounce rounded-full bg-brand-500" style={{ animationDelay: "150ms" }} />
+                <span className="h-1.5 w-1.5 animate-bounce rounded-full bg-brand-500" style={{ animationDelay: "300ms" }} />
               </span>
               typing…
             </p>
@@ -791,7 +791,7 @@ export default function ChatThread({
             aria-label="Search in conversation"
             className={`flex h-9 w-9 items-center justify-center rounded-xl border text-slate-600 hover:bg-slate-50 dark:text-slate-300 dark:hover:bg-slate-700 ${
               searchOpen
-                ? "border-sky-500 bg-sky-50 text-sky-600 dark:border-sky-500 dark:bg-sky-900/30 dark:text-sky-400"
+                ? "border-brand-500 bg-brand-50 text-brand-600 dark:border-brand-500 dark:bg-brand-900/30 dark:text-brand-400"
                 : "border-slate-300 bg-white dark:border-slate-600 dark:bg-slate-800"
             }`}
           >
@@ -807,7 +807,7 @@ export default function ChatThread({
             aria-label="Media, links and docs"
             className={`flex h-9 w-9 items-center justify-center rounded-xl border text-slate-600 hover:bg-slate-50 dark:text-slate-300 dark:hover:bg-slate-700 ${
               showInfo
-                ? "border-sky-500 bg-sky-50 text-sky-600 dark:border-sky-500 dark:bg-sky-900/30 dark:text-sky-400"
+                ? "border-brand-500 bg-brand-50 text-brand-600 dark:border-brand-500 dark:bg-brand-900/30 dark:text-brand-400"
                 : "border-slate-300 bg-white dark:border-slate-600 dark:bg-slate-800"
             }`}
           >
@@ -951,7 +951,7 @@ export default function ChatThread({
                       }}
                       className={`max-w-[78vw] break-words rounded-2xl px-3.5 py-2 shadow-sm transition-shadow sm:max-w-md ${
                         mine
-                          ? `rounded-br-md bg-sky-600 text-white ${m.failed ? "!bg-red-500" : ""} ${m.pending ? "opacity-70" : ""}`
+                          ? `rounded-br-md bg-brand-600 text-white ${m.failed ? "!bg-red-500" : ""} ${m.pending ? "opacity-70" : ""}`
                           : "rounded-bl-md bg-slate-100 text-slate-800 dark:bg-slate-700 dark:text-slate-100"
                       } ${flashId === m.id ? "ring-2 ring-amber-400 ring-offset-2 ring-offset-slate-50 dark:ring-offset-slate-900" : ""}`}
                     >
@@ -965,7 +965,7 @@ export default function ChatThread({
                           className={`mb-1.5 block w-full rounded-lg border-l-4 px-2 py-1 text-left text-xs ${
                             mine
                               ? "border-white/60 bg-white/10 text-white/90"
-                              : "border-sky-400 bg-slate-200/70 text-slate-600 dark:bg-slate-600/40 dark:text-slate-200"
+                              : "border-brand-400 bg-slate-200/70 text-slate-600 dark:bg-slate-600/40 dark:text-slate-200"
                           }`}
                         >
                           <span className="block font-semibold">
@@ -985,7 +985,7 @@ export default function ChatThread({
                         <button
                           type="button"
                           onClick={() => toggleOriginal(m.id)}
-                          className="mt-1 block text-[11px] font-medium text-sky-700 opacity-0 transition-opacity hover:underline group-hover:opacity-100 dark:text-sky-400"
+                          className="mt-1 block text-[11px] font-medium text-brand-700 opacity-0 transition-opacity hover:underline group-hover:opacity-100 dark:text-brand-400"
                         >
                           {showingOriginal ? "Show translation" : "Show original"}
                         </button>
@@ -1024,7 +1024,7 @@ export default function ChatThread({
                             onClick={() => void handleReact(m.id, r.emoji)}
                             className={`flex items-center gap-1 rounded-full border px-1.5 py-0.5 text-xs ${
                               r.mine
-                                ? "border-sky-400 bg-sky-50 dark:border-sky-500 dark:bg-sky-900/30"
+                                ? "border-brand-400 bg-brand-50 dark:border-brand-500 dark:bg-brand-900/30"
                                 : "border-slate-200 bg-white dark:border-slate-600 dark:bg-slate-800"
                             }`}
                           >
@@ -1068,7 +1068,7 @@ export default function ChatThread({
               className="pointer-events-auto flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-3 py-1.5 text-xs font-medium text-slate-600 shadow-lg hover:bg-slate-50 dark:border-slate-600 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700"
             >
               {newWhileAway > 0 && (
-                <span className="flex h-5 min-w-5 items-center justify-center rounded-full bg-sky-600 px-1 text-[10px] font-semibold text-white">
+                <span className="flex h-5 min-w-5 items-center justify-center rounded-full bg-brand-600 px-1 text-[10px] font-semibold text-white">
                   {newWhileAway > 99 ? "99+" : newWhileAway}
                 </span>
               )}
@@ -1081,9 +1081,9 @@ export default function ChatThread({
       {/* Composer */}
       <div className="border-t border-slate-200 bg-white p-2.5 dark:border-slate-700 dark:bg-slate-800">
         {replyingTo && (
-          <div className="mb-2 flex items-center gap-2 rounded-lg border-l-4 border-sky-500 bg-slate-100 px-3 py-1.5 text-xs dark:bg-slate-700">
+          <div className="mb-2 flex items-center gap-2 rounded-lg border-l-4 border-brand-500 bg-slate-100 px-3 py-1.5 text-xs dark:bg-slate-700">
             <div className="min-w-0 flex-1">
-              <span className="block font-semibold text-sky-700 dark:text-sky-400">
+              <span className="block font-semibold text-brand-700 dark:text-brand-400">
                 Replying to {replyingTo.senderId === meId ? "yourself" : other.name.split(" ")[0]}
               </span>
               <span className="block truncate text-slate-500 dark:text-slate-300">
@@ -1158,7 +1158,7 @@ export default function ChatThread({
               onClick={() => setShowEmoji((s) => !s)}
               title="Emoji"
               aria-label="Emoji"
-              className={`btn-secondary !rounded-xl !px-3 ${showEmoji ? "!border-sky-500 !bg-sky-50 !text-sky-600 dark:!bg-sky-900/30" : ""}`}
+              className={`btn-secondary !rounded-xl !px-3 ${showEmoji ? "!border-brand-500 !bg-brand-50 !text-brand-600 dark:!bg-brand-900/30" : ""}`}
             >
               <span className="text-base leading-none">🙂</span>
             </button>

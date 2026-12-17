@@ -32,7 +32,7 @@ export default function OfficeClocks({ myCode }: { myCode?: string }) {
                 <b>{o.code}</b>
                 <span className="text-slate-400">{o.label}</span>
                 {o.code === myCode && (
-                  <span className="rounded-full bg-sky-100 px-1.5 py-0.5 text-[10px] font-medium text-sky-700">you</span>
+                  <span className="rounded-full bg-brand-100 px-1.5 py-0.5 text-[10px] font-medium text-brand-700">you</span>
                 )}
               </span>
               <span className="flex items-center gap-2">

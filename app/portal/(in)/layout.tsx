@@ -4,8 +4,9 @@ import { requireClient } from "@/lib/clientAuth";
 import { clientLogout } from "@/lib/actions/portal";
 import ThemeToggle from "@/components/ThemeToggle";
 import SetupGate from "@/components/SetupGate";
+import BrandLogo, { BrandMark } from "@/components/BrandLogo";
 
-export const metadata: Metadata = { title: "Client portal · Looms & Berries" };
+export const metadata: Metadata = { title: "Client portal · Donetella" };
 
 export default async function PortalLayout({ children }: { children: React.ReactNode }) {
   const contact = await requireClient();
@@ -15,10 +16,11 @@ export default async function PortalLayout({ children }: { children: React.React
       <header className="border-b border-slate-200 bg-white dark:border-slate-700 dark:bg-slate-800">
         <div className="mx-auto flex h-16 max-w-5xl items-center gap-3 px-4">
           <Link href="/portal" className="flex items-center gap-2">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/icon-192.png" alt="" className="h-8 w-8 rounded-lg" />
-            <span className="hidden font-bold sm:inline">
-              Looms <span className="text-sky-600">&amp;</span> Berries
+            <span className="hidden sm:inline">
+              <BrandLogo />
+            </span>
+            <span className="sm:hidden">
+              <BrandMark className="h-6 w-auto text-brand-700 dark:text-slate-100" />
             </span>
             <span className="badge bg-violet-100 text-violet-700 dark:bg-violet-950/50 dark:text-violet-300">{contact.client.name}</span>
           </Link>

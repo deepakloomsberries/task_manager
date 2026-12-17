@@ -149,13 +149,13 @@ export default async function CalendarPage(
           <div className="flex rounded-lg border border-slate-300 p-0.5 text-sm">
             <Link
               href={buildQuery({ scope: undefined, assignee: undefined })}
-              className={`rounded-md px-3 py-1 ${mine ? "bg-sky-600 text-white" : "text-slate-600 hover:bg-slate-100"}`}
+              className={`rounded-md px-3 py-1 ${mine ? "bg-brand-600 text-white" : "text-slate-600 hover:bg-slate-100"}`}
             >
               My tasks
             </Link>
             <Link
               href={buildQuery({ scope: "all" })}
-              className={`rounded-md px-3 py-1 ${!mine ? "bg-sky-600 text-white" : "text-slate-600 hover:bg-slate-100"}`}
+              className={`rounded-md px-3 py-1 ${!mine ? "bg-brand-600 text-white" : "text-slate-600 hover:bg-slate-100"}`}
             >
               Everyone
             </Link>

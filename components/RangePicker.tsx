@@ -29,7 +29,7 @@ export default function RangePicker({
             href={`${basePath}?range=${p.key}`}
             className={`rounded-lg px-3 py-1.5 text-sm font-medium transition-colors ${
               active
-                ? "bg-sky-600 text-white"
+                ? "bg-brand-600 text-white"
                 : "border border-slate-300 text-slate-600 hover:bg-slate-50 dark:border-slate-600 dark:text-slate-300 dark:hover:bg-slate-700"
             }`}
           >

@@ -27,7 +27,7 @@ export default async function PortalHome(props: { searchParams: Promise<{ ok?: s
       {searchParams.ok === "password" && <FlashToast message="Password saved." />}
       <div>
         <h1 className="text-2xl font-bold">Hello {contact.name.split(" ")[0]} 👋</h1>
-        <p className="text-sm text-slate-500">Here&apos;s where your projects with Looms &amp; Berries stand.</p>
+        <p className="text-sm text-slate-500">Here&apos;s where your projects with Donetella stand.</p>
       </div>
 
       {waiting.length > 0 && (
@@ -40,7 +40,7 @@ export default async function PortalHome(props: { searchParams: Promise<{ ok?: s
                   <span className="flex-1 font-medium">{t.title}</span>
                   <span className="text-xs text-slate-500">{t.project}</span>
                   {t.clientStatus === "CHANGES" && <span className="badge bg-amber-100 text-amber-800">Changes asked</span>}
-                  <span className="text-sky-700 dark:text-sky-400">Review →</span>
+                  <span className="text-brand-700 dark:text-brand-400">Review →</span>
                 </Link>
               </li>
             ))}

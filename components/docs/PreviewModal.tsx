@@ -47,7 +47,7 @@ export default function PreviewModal({ items, index, onIndex, onClose }: { items
             <a href={src} target="_blank" rel="noreferrer" className="rounded-lg bg-white/10 px-3 py-1.5 text-sm hover:bg-white/20">
               Open in new tab ↗
             </a>
-            <a href={`${src}?download=1`} className="rounded-lg bg-sky-600 px-3 py-1.5 text-sm hover:bg-sky-500">
+            <a href={`${src}?download=1`} className="rounded-lg bg-brand-600 px-3 py-1.5 text-sm hover:bg-brand-500">
               ⬇ Download
             </a>
           </>

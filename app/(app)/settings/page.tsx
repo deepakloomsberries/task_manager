@@ -137,7 +137,7 @@ export default async function SettingsPage(
               type="checkbox"
               name="emailNotifications"
               defaultChecked={user.emailNotifications}
-              className="mt-0.5 h-4 w-4 rounded border-slate-300 text-sky-600 focus:ring-sky-500"
+              className="mt-0.5 h-4 w-4 rounded border-slate-300 text-brand-600 focus:ring-brand-500"
             />
             <span className="text-sm">
               <span className="font-medium">Email notifications</span>
@@ -151,7 +151,7 @@ export default async function SettingsPage(
               type="checkbox"
               name="dailyDigest"
               defaultChecked={user.dailyDigest}
-              className="mt-0.5 h-4 w-4 rounded border-slate-300 text-sky-600 focus:ring-sky-500"
+              className="mt-0.5 h-4 w-4 rounded border-slate-300 text-brand-600 focus:ring-brand-500"
             />
             <span className="text-sm">
               <span className="font-medium">Morning summary email</span>

@@ -17,7 +17,7 @@ export default async function PortalFiles() {
     <div className="space-y-5">
       <div>
         <h1 className="text-2xl font-bold">Files</h1>
-        <p className="text-sm text-slate-500">Documents Looms &amp; Berries has shared with {contact.client.name}.</p>
+        <p className="text-sm text-slate-500">Documents Donetella has shared with {contact.client.name}.</p>
       </div>
       <div className="card overflow-x-auto">
         {files.length === 0 ? (
@@ -32,7 +32,7 @@ export default async function PortalFiles() {
                     href={a.storedName ? `/api/portal/files/${a.id}` : a.externalUrl!}
                     target="_blank"
                     rel="noreferrer"
-                    className="block truncate font-medium text-sky-700 hover:underline dark:text-sky-400"
+                    className="block truncate font-medium text-brand-700 hover:underline dark:text-brand-400"
                   >
                     {a.originalName}
                   </a>

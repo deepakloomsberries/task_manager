@@ -114,7 +114,7 @@ export default function SearchSelect({
                 onChange={(e) => setQuery(e.target.value)}
                 onKeyDown={onKeyDown}
                 placeholder={searchPlaceholder}
-                className="w-full rounded-md border border-slate-200 px-2.5 py-1.5 text-sm outline-none focus:border-sky-400"
+                className="w-full rounded-md border border-slate-200 px-2.5 py-1.5 text-sm outline-none focus:border-brand-400"
               />
             </div>
           )}
@@ -135,8 +135,8 @@ export default function SearchSelect({
                     choose(o.value);
                   }}
                   className={`flex w-full items-center justify-between gap-2 px-3 py-1.5 text-left text-sm ${
-                    i === active ? "bg-sky-50" : "hover:bg-slate-50"
-                  } ${o.value === value ? "font-medium text-sky-700" : "text-slate-700"}`}
+                    i === active ? "bg-brand-50" : "hover:bg-slate-50"
+                  } ${o.value === value ? "font-medium text-brand-700" : "text-slate-700"}`}
                 >
                   <span className="truncate">{o.label}</span>
                   {o.hint && <span className="shrink-0 text-xs text-slate-400">{o.hint}</span>}

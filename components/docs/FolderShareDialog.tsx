@@ -53,7 +53,7 @@ export default function FolderShareDialog({ folderId, onClose }: { folderId: num
                       >
                         <UserAvatar user={p} size={28} />
                         <span className="flex-1">{p.name}</span>
-                        <span className="text-xs text-sky-700">Add</span>
+                        <span className="text-xs text-brand-700">Add</span>
                       </button>
                     </li>
                   ))}
@@ -87,10 +87,10 @@ export default function FolderShareDialog({ folderId, onClose }: { folderId: num
             {info.canManage ? (
               <select value={info.access} disabled={pending} onChange={(e) => run(setFolderAccess(info.id, e.target.value))} className="input !w-auto" aria-label="Folder access">
                 <option value="RESTRICTED">🔒 Restricted — only you and the people added</option>
-                <option value="COMPANY">🏢 Looms &amp; Berries — everyone in the company</option>
+                <option value="COMPANY">🏢 Donetella — everyone in the company</option>
               </select>
             ) : (
-              <p className="text-sm">{info.access === "RESTRICTED" ? "🔒 Restricted" : "🏢 Looms & Berries"}</p>
+              <p className="text-sm">{info.access === "RESTRICTED" ? "🔒 Restricted" : "🏢 Donetella"}</p>
             )}
             <p className="mt-1 text-xs text-slate-500">Want a public link? Select files and use “Share as one link”.</p>
           </div>

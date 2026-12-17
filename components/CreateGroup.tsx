@@ -67,7 +67,7 @@ export default function CreateGroup({ users, onDone }: { users: Person[]; onDone
               type="checkbox"
               checked={selected.has(u.id)}
               onChange={() => toggle(u.id)}
-              className="h-4 w-4 shrink-0 rounded border-slate-300 text-sky-600 focus:ring-sky-500"
+              className="h-4 w-4 shrink-0 rounded border-slate-300 text-brand-600 focus:ring-brand-500"
             />
             <UserAvatar user={u} size={32} />
             <div className="min-w-0 flex-1">

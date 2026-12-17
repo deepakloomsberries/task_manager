@@ -5,9 +5,10 @@ import { publicLinkLive } from "@/lib/docAccess";
 import { canShowInline } from "@/lib/fileResponse";
 import { isUnlocked } from "@/lib/publicAccess";
 import PublicPasswordForm from "@/components/PublicPasswordForm";
+import BrandLogo from "@/components/BrandLogo";
 
 export const dynamic = "force-dynamic";
-export const metadata: Metadata = { title: "Shared file · Looms & Berries", robots: { index: false, follow: false } };
+export const metadata: Metadata = { title: "Shared file · Donetella", robots: { index: false, follow: false } };
 
 /** The page someone outside the company sees when you send them a file link. */
 export default async function PublicFilePage(props: { params: Promise<{ token: string }>; searchParams: Promise<{ error?: string }> }) {
@@ -22,10 +23,10 @@ export default async function PublicFilePage(props: { params: Promise<{ token: s
   const isImage = live && !!a!.storedName && a!.mimeType.startsWith("image/") && canShowInline(a!.mimeType);
 
   return (
-    <main className="flex min-h-screen items-center justify-center bg-gradient-to-br from-sky-50 via-slate-50 to-slate-100 p-4 dark:from-slate-900 dark:via-slate-900 dark:to-slate-800">
+    <main className="flex min-h-screen items-center justify-center bg-gradient-to-br from-brand-50 via-slate-50 to-slate-100 p-4 dark:from-slate-900 dark:via-slate-900 dark:to-slate-800">
       <div className="card w-full max-w-lg p-8 text-center">
-        <div className="mb-6 text-2xl font-bold">
-          Looms <span className="text-sky-600">&amp;</span> Berries
+        <div className="mb-6 flex justify-center">
+          <BrandLogo size="lg" />
         </div>
         {locked ? (
           <PublicPasswordForm kind="f" token={token} error={error} />
@@ -45,7 +46,7 @@ export default async function PublicFilePage(props: { params: Promise<{ token: s
             )}
             <h1 className="break-words text-lg font-semibold">{a!.originalName}</h1>
             <p className="mt-1 text-sm text-slate-500">
-              {a!.storedName ? fmtSize(a!.size) + " · " : ""}Shared by {a!.uploadedBy?.name.split(" ")[0] ?? "Looms & Berries"}
+              {a!.storedName ? fmtSize(a!.size) + " · " : ""}Shared by {a!.uploadedBy?.name.split(" ")[0] ?? "Donetella"}
               {a!.shareExpiresAt && (
                 <> · link works until {a!.shareExpiresAt.toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" })}</>
               )}
@@ -70,7 +71,7 @@ export default async function PublicFilePage(props: { params: Promise<{ token: s
             </div>
           </>
         )}
-        <p className="mt-8 text-xs text-slate-400">Shared securely from the Looms &amp; Berries workspace.</p>
+        <p className="mt-8 text-xs text-slate-400">Shared securely from the Donetella workspace.</p>
       </div>
     </main>
   );

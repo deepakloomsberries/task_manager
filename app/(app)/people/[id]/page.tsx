@@ -42,7 +42,7 @@ const PROFILE_MESSAGES: Record<string, { text: string; error?: boolean }> = {
 
 const ROLE_BADGE: Record<string, string> = {
   ADMIN: "bg-purple-100 text-purple-700 dark:bg-purple-950/50 dark:text-purple-300",
-  MANAGER: "bg-sky-100 text-sky-700 dark:bg-sky-950/50 dark:text-sky-300",
+  MANAGER: "bg-brand-100 text-brand-700 dark:bg-brand-950/50 dark:text-brand-300",
   EMPLOYEE: "bg-slate-100 text-slate-600 dark:bg-slate-700 dark:text-slate-300",
 };
 const ROLE_LABEL: Record<string, string> = { ADMIN: "Admin", MANAGER: "Manager", EMPLOYEE: "Employee" };
@@ -171,7 +171,7 @@ export default async function PersonProfilePage(
     },
     { label: "Completed", value: String(doneCount) },
     { label: "Done this week", value: String(doneThisWeek), accent: "text-green-600" },
-    { label: "On-time", value: onTimePct === null ? "—" : `${onTimePct}%`, accent: "text-sky-600" },
+    { label: "On-time", value: onTimePct === null ? "—" : `${onTimePct}%`, accent: "text-brand-600" },
     {
       label: "Avg cycle",
       value: avgCycleDays === null ? "—" : `${avgCycleDays < 10 ? avgCycleDays.toFixed(1) : Math.round(avgCycleDays)}d`,
@@ -377,7 +377,7 @@ export default async function PersonProfilePage(
               <div key={i} className="flex flex-1 flex-col items-center gap-1" title={`${w.count} completed`}>
                 <div className="text-[10px] font-medium text-slate-500">{w.count || ""}</div>
                 <div
-                  className={`w-full rounded-t ${i === 7 ? "bg-sky-500" : "bg-sky-200 dark:bg-sky-900"}`}
+                  className={`w-full rounded-t ${i === 7 ? "bg-brand-500" : "bg-brand-200 dark:bg-brand-900"}`}
                   style={{ height: `${Math.max(3, (w.count / tpPeak) * 72)}px` }}
                 />
                 <div className="text-[9px] text-slate-400">

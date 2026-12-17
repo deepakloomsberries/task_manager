@@ -8,13 +8,13 @@ body {
 
 @layer components {
   .input {
-    @apply w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm outline-none focus:border-sky-500 focus:ring-2 focus:ring-sky-100 dark:border-slate-600 dark:bg-slate-800 dark:text-slate-100 dark:focus:ring-sky-900/40;
+    @apply w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm outline-none focus:border-brand-500 focus:ring-2 focus:ring-brand-100 dark:border-slate-600 dark:bg-slate-800 dark:text-slate-100 dark:focus:ring-brand-900/40;
   }
   .btn {
     @apply inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2 text-sm font-medium transition-colors;
   }
   .btn-primary {
-    @apply btn bg-sky-600 text-white hover:bg-sky-700;
+    @apply btn bg-brand-700 text-white hover:bg-brand-800 dark:bg-brand-100 dark:text-brand-900 dark:hover:bg-white;
   }
   .btn-secondary {
     @apply btn border border-slate-300 bg-white text-slate-700 hover:bg-slate-50 dark:border-slate-600 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700;
@@ -100,9 +100,9 @@ body {
 .dark .bg-teal-50 { @apply bg-teal-950/40; }
 .dark .bg-teal-100 { @apply bg-teal-950/60; }
 .dark .text-teal-600, .dark .text-teal-700, .dark .text-teal-800 { @apply text-teal-300; }
-.dark .bg-sky-50 { @apply bg-sky-950/50; }
-.dark .bg-sky-100 { @apply bg-sky-950/70; }
-.dark .text-sky-600, .dark .text-sky-700, .dark .text-sky-800 { @apply text-sky-300; }
+.dark .bg-brand-50 { @apply bg-brand-950/50; }
+.dark .bg-brand-100 { @apply bg-brand-950/70; }
+.dark .text-brand-600, .dark .text-brand-700, .dark .text-brand-800 { @apply text-brand-300; }
 .dark .bg-blue-50 { @apply bg-blue-950/40; }
 .dark .bg-blue-100 { @apply bg-blue-950/60; }
 .dark .text-blue-600, .dark .text-blue-700, .dark .text-blue-800 { @apply text-blue-300; }

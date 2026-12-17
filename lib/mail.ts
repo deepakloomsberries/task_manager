@@ -1,7 +1,7 @@
 import nodemailer from "nodemailer";
 
 const APP_URL = process.env.APP_URL ?? "http://localhost:3000";
-const APP_NAME = "Looms & Berries Tasks";
+const APP_NAME = "Donetella Tasks";
 
 function getTransporter() {
   if (!process.env.SMTP_USER || !process.env.SMTP_PASS) return null;
@@ -65,11 +65,11 @@ export function emailShell(title: string, lines: string[], link: string, linkLab
   return `
   <div style="font-family:Arial,Helvetica,sans-serif;max-width:560px;margin:0 auto;padding:24px;border:1px solid #e2e8f0;border-radius:12px">
     <h2 style="margin:0 0 4px;color:#0f172a">${APP_NAME}</h2>
-    <h3 style="margin:16px 0 8px;color:#0369a1">${title}</h3>
+    <h3 style="margin:16px 0 8px;color:#373435">${title}</h3>
     ${lines.map((l) => `<p style="margin:4px 0;color:#334155;font-size:14px">${l}</p>`).join("")}
     ${extraHtml}
     <p style="margin:20px 0 0">
-      <a href="${link}" style="background:#0284c7;color:#fff;text-decoration:none;padding:10px 18px;border-radius:8px;font-size:14px">${linkLabel}</a>
+      <a href="${link}" style="background:#373435;color:#fff;text-decoration:none;padding:10px 18px;border-radius:8px;font-size:14px">${linkLabel}</a>
     </p>
   </div>`;
 }
@@ -351,14 +351,14 @@ export function notifyClientWelcome(opts: { to: string; name: string; client: st
     `Hi ${esc(opts.name)},`,
     opts.reset
       ? `Your password for the <b>${esc(opts.client)}</b> client portal has been reset.`
-      : `You now have access to the <b>Looms &amp; Berries client portal</b> for <b>${esc(opts.client)}</b>. Follow your projects' progress, download files and approve work in one place.`,
+      : `You now have access to the <b>Donetella client portal</b> for <b>${esc(opts.client)}</b>. Follow your projects' progress, download files and approve work in one place.`,
     `Sign in with <b>${esc(opts.to)}</b> and this temporary password:`,
     `<b style="font-size:16px;letter-spacing:1px">${esc(opts.password)}</b>`,
     `You'll be asked to choose your own password when you sign in.`,
   ];
   sendMail(
     opts.to,
-    opts.reset ? "Your client portal password was reset" : "Your Looms & Berries client portal access",
+    opts.reset ? "Your client portal password was reset" : "Your Donetella client portal access",
     emailShell(opts.reset ? "Password reset" : "Welcome to the client portal", lines, `${APP_URL}/portal/login`, "Open the portal")
   );
 }
@@ -366,7 +366,7 @@ export function notifyClientWelcome(opts: { to: string; name: string; client: st
 /** To a client's contacts when the team replies on a shared task. */
 export function notifyClientReply(opts: { to: string[]; from: string; taskId: number; taskTitle: string; body: string }) {
   const lines = [
-    `<b>${esc(opts.from)}</b> from Looms &amp; Berries replied on <b>${esc(opts.taskTitle)}</b>:`,
+    `<b>${esc(opts.from)}</b> from Donetella replied on <b>${esc(opts.taskTitle)}</b>:`,
     `<i>"${esc(opts.body.length > 400 ? opts.body.slice(0, 400) + "…" : opts.body)}"</i>`,
   ];
   sendBulkMail(

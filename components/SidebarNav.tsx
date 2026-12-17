@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import BrandLogo from "@/components/BrandLogo";
 
 type NavItem = { href: string; label: string; icon: string };
 
@@ -45,14 +46,14 @@ function NavLink({
       onClick={onNavigate}
       className={`flex items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors ${
         active
-          ? "bg-sky-50 text-sky-700 dark:bg-sky-950/50 dark:text-sky-300"
+          ? "bg-brand-50 text-brand-700 dark:bg-brand-950/50 dark:text-brand-300"
           : "text-slate-600 hover:bg-slate-100 hover:text-slate-900 dark:text-slate-300 dark:hover:bg-slate-700"
       }`}
     >
       <span className="w-5 text-center text-base leading-none">{item.icon}</span>
       <span className="flex-1">{item.label}</span>
       {badge ? (
-        <span className="flex h-5 min-w-5 items-center justify-center rounded-full bg-sky-600 px-1.5 text-[10px] font-bold text-white">
+        <span className="flex h-5 min-w-5 items-center justify-center rounded-full bg-brand-600 px-1.5 text-[10px] font-bold text-white">
           {badge > 99 ? "99+" : badge}
         </span>
       ) : null}
@@ -146,8 +147,8 @@ export default function SidebarNav({
 
 export function Brand() {
   return (
-    <span className="text-lg font-bold">
-      Looms <span className="text-sky-600">&amp;</span> Berries
+    <span className="block py-0.5" title="Donetella Tasks">
+      <BrandLogo />
     </span>
   );
 }

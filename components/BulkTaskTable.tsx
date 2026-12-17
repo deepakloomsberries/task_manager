@@ -55,12 +55,12 @@ export default function BulkTaskTable({
   return (
     <div className="space-y-3">
       {sel.size > 0 && (
-        <div className="sticky top-0 z-20 flex flex-wrap items-center gap-2 rounded-xl border border-sky-200 bg-sky-50 p-3 shadow-sm dark:border-sky-900/60 dark:bg-sky-950/40">
-          <span className="text-sm font-semibold text-sky-700 dark:text-sky-300">{sel.size} selected</span>
+        <div className="sticky top-0 z-20 flex flex-wrap items-center gap-2 rounded-xl border border-brand-200 bg-brand-50 p-3 shadow-sm dark:border-brand-900/60 dark:bg-brand-950/40">
+          <span className="text-sm font-semibold text-brand-700 dark:text-brand-300">{sel.size} selected</span>
           <button type="button" onClick={() => setSel(new Set())} className="text-xs text-slate-500 hover:underline">
             Clear
           </button>
-          <div className="mx-1 h-5 w-px bg-sky-200 dark:bg-sky-900" />
+          <div className="mx-1 h-5 w-px bg-brand-200 dark:bg-brand-900" />
 
           <form action={bulkTaskAction}>
             <input type="hidden" name="ids" value={idsStr} />
@@ -151,7 +151,7 @@ export default function BulkTaskTable({
               </tr>
             )}
             {rows.map((t) => (
-              <tr key={t.id} className={`hover:bg-slate-50 ${sel.has(t.id) ? "bg-sky-50/60 dark:bg-sky-950/20" : ""}`}>
+              <tr key={t.id} className={`hover:bg-slate-50 ${sel.has(t.id) ? "bg-brand-50/60 dark:bg-brand-950/20" : ""}`}>
                 <td className="td">
                   <input
                     type="checkbox"
@@ -191,7 +191,7 @@ export default function BulkTaskTable({
                     // See Board.tsx — a stale prefetch keyed on a different (or
                     // absent) `back` value would serve the wrong content here.
                     prefetch={false}
-                    className="font-medium text-sky-700 hover:underline"
+                    className="font-medium text-brand-700 hover:underline"
                   >
                     {t.title}
                   </Link>

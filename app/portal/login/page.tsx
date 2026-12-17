@@ -4,8 +4,9 @@ import { db } from "@/lib/db";
 import { clientLogin } from "@/lib/actions/portal";
 import { getClientSession } from "@/lib/clientAuth";
 import PasswordField from "@/components/PasswordField";
+import { BrandLockup } from "@/components/BrandLogo";
 
-export const metadata: Metadata = { title: "Client portal · Looms & Berries" };
+export const metadata: Metadata = { title: "Client portal · Donetella" };
 export const dynamic = "force-dynamic";
 
 export default async function PortalLoginPage(props: { searchParams: Promise<{ error?: string }> }) {
@@ -21,10 +22,8 @@ export default async function PortalLoginPage(props: { searchParams: Promise<{ e
     <main className="flex min-h-screen items-center justify-center bg-gradient-to-br from-violet-50 via-slate-50 to-slate-100 p-4 dark:from-slate-900 dark:via-slate-900 dark:to-slate-800">
       <div className="card w-full max-w-md p-8">
         <div className="mb-8 text-center">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/icon-192.png" alt="" className="mx-auto mb-4 h-14 w-14 rounded-2xl shadow-sm" />
-          <div className="mb-1 text-3xl font-bold">
-            Looms <span className="text-sky-600">&amp;</span> Berries
+          <div className="mb-3">
+            <BrandLockup className="h-28" />
           </div>
           <p className="text-sm font-medium text-violet-700 dark:text-violet-300">Client portal</p>
           <p className="mt-2 text-sm text-slate-500">Follow your orders&apos; progress, download files and approve work.</p>
@@ -56,7 +55,7 @@ export default async function PortalLoginPage(props: { searchParams: Promise<{ e
           </button>
         </form>
         <p className="mt-6 text-center text-xs text-slate-400">
-          Forgot your password or need access? Contact your Looms &amp; Berries account manager.
+          Forgot your password or need access? Contact your Donetella account manager.
         </p>
       </div>
     </main>

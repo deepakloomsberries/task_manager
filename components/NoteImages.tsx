@@ -113,7 +113,7 @@ const NoteImages = forwardRef<NoteImagesHandle, { noteId: number; images: NoteIm
             {...dragHandlers}
             className={`grid gap-1 overflow-hidden rounded-lg ${
               images.length === 1 ? "grid-cols-1" : "grid-cols-2"
-            } ${dragOver ? "ring-2 ring-sky-400" : ""}`}
+            } ${dragOver ? "ring-2 ring-brand-400" : ""}`}
           >
             {images.map((img) => (
               <div key={img.id} className="group/img relative">
@@ -149,7 +149,7 @@ const NoteImages = forwardRef<NoteImagesHandle, { noteId: number; images: NoteIm
             onClick={() => fileRef.current?.click()}
             {...dragHandlers}
             className={`flex w-full items-center gap-1.5 rounded-md px-1 py-1 text-xs text-slate-400 hover:text-slate-600 ${
-              dragOver ? "ring-2 ring-sky-400" : ""
+              dragOver ? "ring-2 ring-brand-400" : ""
             }`}
           >
             <span>📷</span>

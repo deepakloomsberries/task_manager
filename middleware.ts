@@ -89,7 +89,7 @@ async function portal(req: NextRequest, pathname: string) {
 export const config = {
   matcher: [
     // marketing/ and guide/ hold the public /about and /use pages' screenshots —
-    // static assets, never auth-gated, same as the icon files already excluded here.
-    "/((?!_next/static|_next/image|favicon.ico|api|manifest.webmanifest|sw.js|icon.png|icon-192.png|icon-512.png|apple-touch-icon.png|marketing/|guide/).*)",
+    // static assets, never auth-gated, same as the icon files and brand/ logo art excluded here.
+    "/((?!_next/static|_next/image|favicon.ico|favicon.svg|brand/|api|manifest.webmanifest|sw.js|icon.png|icon-192.png|icon-512.png|apple-touch-icon.png|marketing/|guide/).*)",
   ],
 };

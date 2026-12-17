@@ -17,7 +17,7 @@ import {
 
 const ACCESS = [
   { value: "RESTRICTED", icon: "🔒", label: "Restricted", hint: "Only you, admins and the people added above" },
-  { value: "COMPANY", icon: "🏢", label: "Looms & Berries", hint: "Everyone in the company can open it" },
+  { value: "COMPANY", icon: "🏢", label: "Donetella", hint: "Everyone in the company can open it" },
   { value: "PUBLIC", icon: "🌐", label: "Anyone with the link", hint: "Anyone on the internet with the link can download it — no sign-in" },
 ] as const;
 
@@ -138,13 +138,13 @@ export default function ShareFileDialog({ fileId, onClose }: { fileId: number; o
                     {Array.from(picked).map((id) => {
                       const p = info.directory.find((d) => d.id === id);
                       return (
-                        <span key={id} className="flex items-center gap-1 rounded-full bg-sky-50 py-0.5 pl-2 pr-1 text-sm text-sky-800 dark:bg-sky-950/50 dark:text-sky-200">
+                        <span key={id} className="flex items-center gap-1 rounded-full bg-brand-50 py-0.5 pl-2 pr-1 text-sm text-brand-800 dark:bg-brand-950/50 dark:text-brand-200">
                           {p?.name}
                           <button
                             type="button"
                             aria-label={`Remove ${p?.name}`}
                             onClick={() => setPicked((s) => { const n = new Set(s); n.delete(id); return n; })}
-                            className="rounded-full px-1 hover:bg-sky-100 dark:hover:bg-sky-900"
+                            className="rounded-full px-1 hover:bg-brand-100 dark:hover:bg-brand-900"
                           >
                             ✕
                           </button>

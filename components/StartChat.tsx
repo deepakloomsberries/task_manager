@@ -49,7 +49,7 @@ export default function StartChat({ users, onSelect }: { users: Person[]; onSele
                 <div className="truncate text-xs text-slate-500">{u.jobTitle}</div>
               )}
             </div>
-            <span className="text-xs text-sky-600">Chat →</span>
+            <span className="text-xs text-brand-600">Chat →</span>
           </button>
         ))}
       </div>

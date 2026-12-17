@@ -10,7 +10,7 @@ export default async function VerifyPage(props: { searchParams: Promise<{ error?
   const backup = searchParams.backup === "1";
 
   return (
-    <main className="flex min-h-screen items-center justify-center bg-gradient-to-br from-sky-50 via-slate-50 to-slate-100 p-4">
+    <main className="flex min-h-screen items-center justify-center bg-gradient-to-br from-brand-50 via-slate-50 to-slate-100 p-4">
       <div className="card w-full max-w-md p-8">
         <div className="mb-6 text-center">
           <div className="mb-3 text-4xl">🔐</div>
@@ -18,7 +18,7 @@ export default async function VerifyPage(props: { searchParams: Promise<{ error?
           <p className="mt-1 text-sm text-slate-500">
             {backup
               ? "Enter one of the backup codes you saved when you turned on two-step sign-in."
-              : "Open your authenticator app and enter the 6-digit code for Looms & Berries Tasks."}
+              : "Open your authenticator app and enter the 6-digit code for Donetella Tasks."}
           </p>
         </div>
 
@@ -54,7 +54,7 @@ export default async function VerifyPage(props: { searchParams: Promise<{ error?
         </form>
 
         <div className="mt-5 space-y-2 text-center text-sm">
-          <a href={backup ? "/login/verify" : "/login/verify?backup=1"} className="block text-sky-600 hover:underline">
+          <a href={backup ? "/login/verify" : "/login/verify?backup=1"} className="block text-brand-600 hover:underline">
             {backup ? "Use my authenticator app instead" : "Lost your phone? Use a backup code"}
           </a>
           <a href="/login" className="block text-slate-500 hover:underline">

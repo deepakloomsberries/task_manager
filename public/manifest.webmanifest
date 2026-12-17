@@ -1,13 +1,13 @@
 {
-  "name": "Looms & Berries Tasks",
-  "short_name": "LB Tasks",
-  "description": "Internal task management for Looms & Berries",
+  "name": "Donetella Tasks",
+  "short_name": "Donetella",
+  "description": "Donetella Tasks — internal task management. Feel the luxury.",
   "start_url": "/dashboard",
   "scope": "/",
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#f8fafc",
-  "theme_color": "#0284c7",
+  "theme_color": "#373435",
   "icons": [
     {
       "src": "/icon-192.png",

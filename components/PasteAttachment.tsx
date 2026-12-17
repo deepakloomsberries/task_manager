@@ -215,7 +215,7 @@ export default function PasteAttachment({
           ? "flex flex-wrap items-center gap-2"
           : `flex flex-wrap items-center gap-3 rounded-lg border border-dashed px-4 py-3 transition-colors ${
               dragOver
-                ? "border-sky-400 bg-sky-50 dark:bg-sky-950/30"
+                ? "border-brand-400 bg-brand-50 dark:bg-brand-950/30"
                 : "border-slate-300 bg-slate-50/60 dark:border-slate-600"
             }`
       }`}
@@ -239,7 +239,7 @@ export default function PasteAttachment({
       <button
         type="button"
         onClick={() => setShowLinkForm((s) => !s)}
-        className={`btn-secondary !py-1.5 text-xs ${showLinkForm ? "!border-sky-500 !text-sky-600" : ""}`}
+        className={`btn-secondary !py-1.5 text-xs ${showLinkForm ? "!border-brand-500 !text-brand-600" : ""}`}
       >
         🔗 Add link
       </button>
@@ -317,7 +317,7 @@ export default function PasteAttachment({
               ) : (
                 <div className="mt-1.5 h-1.5 overflow-hidden rounded-full bg-slate-100 dark:bg-slate-700">
                   <div
-                    className={`h-full rounded-full transition-all ${u.status === "done" ? "bg-green-500" : "bg-sky-500"}`}
+                    className={`h-full rounded-full transition-all ${u.status === "done" ? "bg-green-500" : "bg-brand-500"}`}
                     style={{ width: `${u.progress}%` }}
                   />
                 </div>

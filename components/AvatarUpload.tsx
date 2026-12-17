@@ -91,7 +91,7 @@ export default function AvatarUpload({
     <div className="flex flex-wrap items-center gap-5">
       {preview ? (
         // eslint-disable-next-line @next/next/no-img-element
-        <img src={preview} alt="Preview" className="h-[72px] w-[72px] shrink-0 rounded-full object-cover ring-2 ring-sky-200" />
+        <img src={preview} alt="Preview" className="h-[72px] w-[72px] shrink-0 rounded-full object-cover ring-2 ring-brand-200" />
       ) : (
         <UserAvatar user={user} size={72} />
       )}

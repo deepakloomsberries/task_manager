@@ -1,4 +1,4 @@
-# Looms & Berries — Task Manager
+# Donetella — Task Manager
 
 Internal task management application for Looms & Berries employees across all three
 companies (India, UAE, Saudi Arabia). Fully self-hosted.
@@ -94,7 +94,7 @@ Override the seed admin with `ADMIN_EMAIL` / `ADMIN_PASSWORD` env vars before ru
 | `UPLOAD_DIR`   | Folder on the server where attachments are stored (default `./uploads`) |
 | `SMTP_HOST` / `SMTP_PORT` | SMTP server — for Gmail: `smtp.gmail.com` / `465` |
 | `SMTP_USER` / `SMTP_PASS` | Gmail address and its **App Password**. Leave empty to disable email |
-| `SMTP_FROM`    | From header, e.g. `Looms & Berries Tasks <you@gmail.com>` |
+| `SMTP_FROM`    | From header, e.g. `Donetella Tasks <you@gmail.com>` |
 
 ### Getting a Gmail App Password
 

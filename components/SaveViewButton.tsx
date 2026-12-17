@@ -29,7 +29,7 @@ export default function SaveViewButton({ query, back }: { query: string; back: s
         type="button"
         onClick={() => setOpen((o) => !o)}
         title="Save these filters as a quick view"
-        className="rounded-full border border-dashed border-slate-300 px-3 py-1 text-xs font-medium text-slate-500 hover:border-sky-400 hover:text-sky-600 dark:border-slate-600"
+        className="rounded-full border border-dashed border-slate-300 px-3 py-1 text-xs font-medium text-slate-500 hover:border-brand-400 hover:text-brand-600 dark:border-slate-600"
       >
         ★ Save view
       </button>

@@ -19,7 +19,7 @@ export default async function CallPage(props: { params: Promise<{ room: string }
 
   const hash =
     `#userInfo.displayName=${encodeURIComponent(`"${user.name}"`)}` +
-    `&config.subject=${encodeURIComponent('"Looms & Berries call"')}`;
+    `&config.subject=${encodeURIComponent('"Donetella call"')}`;
   const url = `https://${JITSI_DOMAIN}/${room}${hash}`;
 
   return <CallRedirect url={url} />;

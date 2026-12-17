@@ -19,7 +19,7 @@ export async function pushNotification(userId: number, message: string, link?: s
   if (who && chosenPresence(who) === "DND") return;
   // Fire-and-forget browser push — a no-op unless VAPID keys are configured.
   void sendPushToUser(userId, {
-    title: "Looms & Berries Tasks",
+    title: "Donetella Tasks",
     body: message,
     url: link ?? "/notifications",
   }).catch(() => {});

@@ -93,7 +93,7 @@ export default async function TemplatesPage(
               <div className="min-w-0">
                 <Link
                   href={open ? "/templates" : `/templates?open=${t.id}`}
-                  className="font-semibold hover:text-sky-700"
+                  className="font-semibold hover:text-brand-700"
                 >
                   {t.name}
                 </Link>

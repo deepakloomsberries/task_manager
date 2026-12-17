@@ -15,7 +15,7 @@ export default function LeaveTabs({ active, isManager, pending }: { active: "min
           href={t.href}
           className={`-mb-px flex items-center gap-2 border-b-2 px-4 py-2 text-sm font-medium ${
             active === t.key
-              ? "border-sky-600 text-sky-700 dark:text-sky-300"
+              ? "border-brand-600 text-brand-700 dark:text-brand-300"
               : "border-transparent text-slate-500 hover:text-slate-800 dark:hover:text-slate-200"
           }`}
         >

@@ -38,7 +38,7 @@ function section(title: string, color: string, items: string[]) {
 }
 
 const taskLink = (id: number, title: string) =>
-  `<a href="${APP_URL}/tasks/${id}" style="color:#0369a1;text-decoration:none">${esc(title)}</a>`;
+  `<a href="${APP_URL}/tasks/${id}" style="color:#373435;text-decoration:none">${esc(title)}</a>`;
 
 /** Builds the email, or null when there's nothing worth sending. */
 export function buildDigestEmail(d: DigestInput): { subject: string; html: string } | null {
@@ -51,16 +51,16 @@ export function buildDigestEmail(d: DigestInput): { subject: string; html: strin
 
   const waiting = [
     ...d.toReview.map((t) => `${taskLink(t.id, t.title)} <span style="color:#94a3b8">· sent for review${t.by ? ` by ${esc(t.by)}` : ""}</span>`),
-    ...(d.pendingLeave ? [`<a href="${APP_URL}/leave/team" style="color:#0369a1;text-decoration:none">${plural(d.pendingLeave, "leave request")}</a> to approve`] : []),
+    ...(d.pendingLeave ? [`<a href="${APP_URL}/leave/team" style="color:#373435;text-decoration:none">${plural(d.pendingLeave, "leave request")}</a> to approve`] : []),
     ...(d.pendingTimesheets
-      ? [`<a href="${APP_URL}/timesheet/team" style="color:#0369a1;text-decoration:none">${plural(d.pendingTimesheets, "timesheet")}</a> to approve`]
+      ? [`<a href="${APP_URL}/timesheet/team" style="color:#373435;text-decoration:none">${plural(d.pendingTimesheets, "timesheet")}</a> to approve`]
       : []),
   ];
 
   const body = [
     section(`🔴 Overdue (${d.overdue.length})`, "#dc2626", d.overdue.map(task)),
     section(`🟠 Due today (${d.dueToday.length})`, "#d97706", d.dueToday.map(task)),
-    section(`✅ Waiting on you (${approvals})`, "#0369a1", waiting),
+    section(`✅ Waiting on you (${approvals})`, "#373435", waiting),
     section(`🌴 Off today (${d.offToday.length})`, "#059669", d.offToday.map(off)),
     section(`📅 Off this week`, "#64748b", d.offSoon.map(off)),
   ].join("");

@@ -130,7 +130,7 @@ export default async function TeamLeavePage(props: { searchParams: Promise<{ ok?
                 {days.map((d) => {
                   const h = allOfficeHoliday(d);
                   return (
-                    <th key={d} className={`px-0.5 py-2 font-medium ${d === today ? "text-sky-600" : "text-slate-500"}`} title={h?.name}>
+                    <th key={d} className={`px-0.5 py-2 font-medium ${d === today ? "text-brand-600" : "text-slate-500"}`} title={h?.name}>
                       <div>{DOW[weekday(d)]}</div>
                       <div className="font-normal">{Number(d.slice(8))}</div>
                       {h && <div>🎉</div>}
@@ -143,7 +143,7 @@ export default async function TeamLeavePage(props: { searchParams: Promise<{ ok?
               {Array.from(people.entries()).map(([id, p]) => (
                 <tr key={id}>
                   <td className="td whitespace-nowrap text-left">
-                    <Link href={`/people/${id}`} className="flex items-center gap-2 font-medium hover:text-sky-700">
+                    <Link href={`/people/${id}`} className="flex items-center gap-2 font-medium hover:text-brand-700">
                       <UserAvatar user={{ id, name: p.name, avatarPath: p.avatarPath }} size={24} />
                       {p.name}
                     </Link>

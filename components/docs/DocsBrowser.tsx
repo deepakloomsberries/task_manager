@@ -50,7 +50,7 @@ export type FolderItem = { id: number; name: string; access: string; sharedCount
 
 const ACCESS_BADGE: Record<string, { icon: string; title: string }> = {
   RESTRICTED: { icon: "🔒", title: "Restricted — only you and the people it's shared with" },
-  COMPANY: { icon: "🏢", title: "Everyone at Looms & Berries" },
+  COMPANY: { icon: "🏢", title: "Everyone at Donetella" },
   PUBLIC: { icon: "🌐", title: "Anyone with the link" },
 };
 
@@ -230,7 +230,7 @@ export default function DocsBrowser(props: {
       <div className="flex flex-wrap items-center gap-2">
         {tab === "all" ? (
           <nav className="flex min-w-0 flex-1 flex-wrap items-center gap-1 text-sm" aria-label="Folder path">
-            <Link href="/documents" className={`rounded px-1.5 py-0.5 hover:bg-slate-100 dark:hover:bg-slate-700 ${folderId === null ? "font-semibold" : "text-sky-700 dark:text-sky-400"}`}>
+            <Link href="/documents" className={`rounded px-1.5 py-0.5 hover:bg-slate-100 dark:hover:bg-slate-700 ${folderId === null ? "font-semibold" : "text-brand-700 dark:text-brand-400"}`}>
               📂 Documents
             </Link>
             {crumbs.map((c, i) => (
@@ -238,7 +238,7 @@ export default function DocsBrowser(props: {
                 <span className="text-slate-400">›</span>
                 <Link
                   href={`/documents?folder=${c.id}`}
-                  className={`rounded px-1.5 py-0.5 hover:bg-slate-100 dark:hover:bg-slate-700 ${i === crumbs.length - 1 ? "font-semibold" : "text-sky-700 dark:text-sky-400"}`}
+                  className={`rounded px-1.5 py-0.5 hover:bg-slate-100 dark:hover:bg-slate-700 ${i === crumbs.length - 1 ? "font-semibold" : "text-brand-700 dark:text-brand-400"}`}
                 >
                   {c.name}
                 </Link>
@@ -277,8 +277,8 @@ export default function DocsBrowser(props: {
 
       {/* Bulk actions */}
       {sel.length > 0 && (
-        <div className="flex flex-wrap items-center gap-2 rounded-lg border border-sky-200 bg-sky-50 px-4 py-2 text-sm dark:border-sky-900 dark:bg-sky-950/40">
-          <span className="mr-auto font-medium text-sky-800 dark:text-sky-200">{sel.length} selected</span>
+        <div className="flex flex-wrap items-center gap-2 rounded-lg border border-brand-200 bg-brand-50 px-4 py-2 text-sm dark:border-brand-900 dark:bg-brand-950/40">
+          <span className="mr-auto font-medium text-brand-800 dark:text-brand-200">{sel.length} selected</span>
           {inBin ? (
             <>
               <button type="button" disabled={pending} className="btn-secondary !py-1 text-xs" onClick={() => start(async () => { await restoreFiles(sel); flash("Restored."); router.refresh(); })}>
@@ -334,7 +334,7 @@ export default function DocsBrowser(props: {
           )}
           <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
             {items.map((it, i) => (
-              <div key={it.id} className={`card group relative overflow-hidden ${selected.has(it.id) ? "ring-2 ring-sky-500" : ""}`}>
+              <div key={it.id} className={`card group relative overflow-hidden ${selected.has(it.id) ? "ring-2 ring-brand-500" : ""}`}>
                 <button type="button" onClick={() => setPreview(i)} className="block aspect-[4/3] w-full bg-slate-50 dark:bg-slate-900" aria-label={`Preview ${it.name}`}>
                   {it.kind === "image" && !it.isLink ? (
                     // eslint-disable-next-line @next/next/no-img-element
@@ -349,7 +349,7 @@ export default function DocsBrowser(props: {
                     checked={selected.has(it.id)}
                     onChange={() => toggle(it.id)}
                     aria-label={`Select ${it.name}`}
-                    className={`absolute left-2 top-2 h-4 w-4 accent-sky-600 ${selected.has(it.id) ? "" : "opacity-0 group-hover:opacity-100"}`}
+                    className={`absolute left-2 top-2 h-4 w-4 accent-brand-600 ${selected.has(it.id) ? "" : "opacity-0 group-hover:opacity-100"}`}
                   />
                 )}
                 {!inBin && (
@@ -378,7 +378,7 @@ export default function DocsBrowser(props: {
             <thead className="border-b border-slate-200 bg-slate-50 dark:border-slate-700 dark:bg-slate-800/50">
               <tr>
                 <th className="th w-10">
-                  <input type="checkbox" aria-label="Select all" className="h-4 w-4 accent-sky-600" checked={allSel} disabled={!selectable.length} onChange={() => setSelected(allSel ? new Set() : new Set(selectable.map((i) => i.id)))} />
+                  <input type="checkbox" aria-label="Select all" className="h-4 w-4 accent-brand-600" checked={allSel} disabled={!selectable.length} onChange={() => setSelected(allSel ? new Set() : new Set(selectable.map((i) => i.id)))} />
                 </th>
                 <th className="th">
                   <Link href={props.sortHrefs.name} className="hover:underline">
@@ -423,12 +423,12 @@ export default function DocsBrowser(props: {
                 </tr>
               ))}
               {items.map((it, i) => (
-                <tr key={it.id} className={selected.has(it.id) ? "bg-sky-50/70 dark:bg-sky-950/30" : "hover:bg-slate-50 dark:hover:bg-slate-800/50"}>
+                <tr key={it.id} className={selected.has(it.id) ? "bg-brand-50/70 dark:bg-brand-950/30" : "hover:bg-slate-50 dark:hover:bg-slate-800/50"}>
                   <td className="td">
                     <input
                       type="checkbox"
                       aria-label={`Select ${it.name}`}
-                      className="h-4 w-4 accent-sky-600 disabled:opacity-30"
+                      className="h-4 w-4 accent-brand-600 disabled:opacity-30"
                       checked={selected.has(it.id)}
                       disabled={!inBin && !it.canManage && !it.canDelete}
                       onChange={() => toggle(it.id)}
@@ -442,7 +442,7 @@ export default function DocsBrowser(props: {
                         </button>
                       )}
                       <span>{KIND_META[it.kind].icon}</span>
-                      <button type="button" onClick={() => setPreview(i)} className="min-w-0 truncate text-left font-medium text-sky-700 hover:underline dark:text-sky-400" title="Preview">
+                      <button type="button" onClick={() => setPreview(i)} className="min-w-0 truncate text-left font-medium text-brand-700 hover:underline dark:text-brand-400" title="Preview">
                         {it.name}
                       </button>
                       <span className="whitespace-nowrap text-xs text-slate-400" title={ACCESS_BADGE[it.access]?.title}>
@@ -455,7 +455,7 @@ export default function DocsBrowser(props: {
                   <td className="td whitespace-nowrap text-sm text-slate-600">{it.sizeLabel}</td>
                   <td className="td text-sm">
                     {it.taskId ? (
-                      <Link href={`/tasks/${it.taskId}`} className="text-sky-700 hover:underline dark:text-sky-400">
+                      <Link href={`/tasks/${it.taskId}`} className="text-brand-700 hover:underline dark:text-brand-400">
                         {it.taskTitle}
                       </Link>
                     ) : (
@@ -467,7 +467,7 @@ export default function DocsBrowser(props: {
                   <td className="td text-right">
                     <div className="flex items-center justify-end gap-2 text-xs">
                       {!inBin && (
-                        <button type="button" onClick={() => setDialog({ kind: "share", id: it.id })} className="font-medium text-sky-700 hover:underline dark:text-sky-400">
+                        <button type="button" onClick={() => setDialog({ kind: "share", id: it.id })} className="font-medium text-brand-700 hover:underline dark:text-brand-400">
                           {it.canManage ? "Share" : "Link"}
                         </button>
                       )}

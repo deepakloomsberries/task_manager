@@ -206,7 +206,7 @@ export default function NoteCard({
                     type="checkbox"
                     checked={it.done}
                     onChange={() => toggleItem(i)}
-                    className="h-4 w-4 shrink-0 cursor-pointer rounded border-slate-300 text-sky-600 focus:ring-sky-500"
+                    className="h-4 w-4 shrink-0 cursor-pointer rounded border-slate-300 text-brand-600 focus:ring-brand-500"
                   />
                   <button
                     type="button"
@@ -411,7 +411,7 @@ export default function NoteCard({
                       <path d="M4 20a5 5 0 0 1 10 0M18 8v6M15 11h6" strokeLinecap="round" />
                     </svg>
                     {note.shares.length > 0 && (
-                      <span className="absolute -right-0.5 -top-0.5 flex h-3.5 w-3.5 items-center justify-center rounded-full bg-sky-600 text-[9px] font-semibold text-white">
+                      <span className="absolute -right-0.5 -top-0.5 flex h-3.5 w-3.5 items-center justify-center rounded-full bg-brand-600 text-[9px] font-semibold text-white">
                         {note.shares.length}
                       </span>
                     )}

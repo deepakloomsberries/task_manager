@@ -66,7 +66,7 @@ export default function TwoStepCard({
   }, [focus]);
 
   const download = () => {
-    const text = `Looms & Berries Tasks — two-step sign-in backup codes\nEach code works once. Keep them somewhere safe.\n\n${codes!.join("\n")}\n`;
+    const text = `Donetella Tasks — two-step sign-in backup codes\nEach code works once. Keep them somewhere safe.\n\n${codes!.join("\n")}\n`;
     const a = document.createElement("a");
     a.href = URL.createObjectURL(new Blob([text], { type: "text/plain" }));
     a.download = "looms-berries-backup-codes.txt";
